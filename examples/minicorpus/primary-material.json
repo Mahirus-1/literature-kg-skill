@@ -1,0 +1,43 @@
+{
+ "paper_id": "P1",
+ "doi": "10.5555/demo.2023.001",
+ "title": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+ "authors": [
+  "L. Zhang",
+  "M. Ito"
+ ],
+ "license": "CC0-1.0 (text written for this demo)",
+ "source_kind": "synthetic_demo",
+ "paragraphs": [
+  {
+   "paragraph_id": "p-001",
+   "section": "Abstract",
+   "text": "Argyrodite solid electrolytes are promising for all-solid-state batteries, but reported ionic conductivities vary by more than an order of magnitude between laboratories. Here we report argyrodite Li6PS5Cl (LPSC) pellets prepared by a two-step sintering protocol (TSSP). The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent."
+  },
+  {
+   "paragraph_id": "p-002",
+   "section": "Results",
+   "text": "We propose that the discrepancy arises from grain-boundary resistance rather than from bulk transport, and we compare pellets sintered at 500 C and at 650 C. The 650 C pellets show a lower grain-boundary resistance and a higher total conductivity."
+  },
+  {
+   "paragraph_id": "p-003",
+   "section": "Methods",
+   "text": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer. Rietveld refinement gave a cubic argyrodite phase with lattice parameter a = 9.86 angstrom."
+  },
+  {
+   "paragraph_id": "p-004",
+   "section": "Methods",
+   "text": "Electrochemical impedance spectroscopy (EIS) was performed between 1 MHz and 0.1 Hz at 25 C. The Nyquist plots were fitted with an equivalent circuit, and the bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1."
+  },
+  {
+   "paragraph_id": "p-005",
+   "section": "Discussion",
+   "text": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature."
+  },
+  {
+   "paragraph_id": "p-006",
+   "section": "Discussion",
+   "text": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C."
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "status": "answered",
+ "answer": "发现 1 条有原文证据的对立结论，均保留为未解决冲突，没有强行合并。",
+ "detail": {
+  "contradictions": [
+   {
+    "edge_id": "R:cx:d7eac37f",
+    "subject": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+    "object": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+    "polarity": "negative",
+    "papers": [
+     "P2"
+    ],
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-005",
+      "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+      "sentence": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+      "span": [
+       86,
+       236
+      ]
+     }
+    ],
+    "resolution": "unresolved"
+   }
+  ],
+  "same_name_different_instance": [
+   {
+    "conflict_id": "C:fcb245a8",
+    "kind": "same_name_different_instance",
+    "surface": "Zhang et al.",
+    "type": "ExternalWork",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "entity_ids": [
+     "E:EW:zhang-et-al@P1",
+     "E:EW:zhang-et-al@P2"
+    ],
+    "resolution": "kept_separate",
+    "note": "ExternalWork is instance-level; the same term in another paper is kept separate"
+   },
+   {
+    "conflict_id": "C:4b25c62a",
+    "kind": "same_name_different_instance",
+    "surface": "Li6PS5Cl",
+    "type": "Material",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "entity_ids": [
+     "E:MA:li6ps5cl@P1",
+     "E:MA:li6ps5cl@P2"
+    ],
+    "resolution": "kept_separate",
+    "note": "Material is instance-level; the same term in another paper is kept separate"
+   }
+  ]
+ },
+ "unanswerable": [],
+ "subgraph": {
+  "nodes": [
+   "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "E:PA:interfacial-resistance-limits-ionic-transpor"
+  ],
+  "edges": [
+   {
+    "edge_id": "R:re:d601c606",
+    "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+    "predicate": "reports",
+    "object": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-005",
+      "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+      "sentence": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+      "span": [
+       0,
+       76
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:cx:d7eac37f",
+    "subject": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+    "predicate": "contradicts",
+    "object": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "negative",
+    "confidence": 0.55,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-005",
+      "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+      "sentence": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+      "span": [
+       86,
+       236
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:re:a17c9aa2",
+    "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+    "predicate": "reports",
+    "object": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-005",
+      "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+      "sentence": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+      "span": [
+       86,
+       236
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   }
+  ]
+ },
+ "query_id": "Q-contradictions",
+ "preset": "contradictions",
+ "query": "是否存在有证据的对立结论，哪些只是并存而非矛盾",
+ "executed_against": "graph.json",
+ "evidence": [
+  {
+   "edge_id": "R:re:d601c606",
+   "predicate": "reports",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "paper_id": "P2",
+   "paragraph_id": "q-005",
+   "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport."
+  },
+  {
+   "edge_id": "R:cx:d7eac37f",
+   "predicate": "contradicts",
+   "subject": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+   "object": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "paper_id": "P2",
+   "paragraph_id": "q-005",
+   "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation."
+  },
+  {
+   "edge_id": "R:re:a17c9aa2",
+   "predicate": "reports",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+   "paper_id": "P2",
+   "paragraph_id": "q-005",
+   "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "type": "Conclusion",
+   "canonical": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "type": "Conclusion",
+   "canonical": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "type": "Paper",
+   "canonical": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 0
+  }
+ ]
+}

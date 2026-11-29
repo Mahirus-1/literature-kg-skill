@@ -1,0 +1,32 @@
+{
+ "note": "SYNTHETIC DEMO CORPUS. Not real publications. DOIs use the reserved 10.5555 prefix and resolve nowhere. The text was written to exercise the hard cases of the task: same name / different physical sample, cross-paper abbreviation, cited attribution, contradicting interpretation.",
+ "papers": [
+  {
+   "source_id": "P1",
+   "doi": "10.5555/demo.2023.001",
+   "title": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "authors": [
+    "L. Zhang",
+    "M. Ito"
+   ],
+   "license": "CC0-1.0 (text written for this demo)",
+   "file": "primary-material.json",
+   "source_sha256": "ca79585b023f50f354e45e2cf4bf374f28b07bb51be48630e4e3108a8363befa",
+   "n_paragraphs": 6
+  },
+  {
+   "source_id": "P2",
+   "doi": "10.5555/demo.2024.002",
+   "title": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "authors": [
+    "H. Wong"
+   ],
+   "license": "CC0-1.0 (text written for this demo)",
+   "file": "secondary-material.json",
+   "source_sha256": "b61c11f1dbdd926bb28095e8a910ea8e7d0f2170a0c5a346634b84fde32455f6",
+   "n_paragraphs": 6
+  }
+ ],
+ "root_doi": "10.5555/demo.2023.001",
+ "root_doi_note": "The root DOI/title/authors belong to P1 only. They must not be copied onto P2."
+}

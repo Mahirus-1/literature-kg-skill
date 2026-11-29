@@ -1,0 +1,77 @@
+{
+ "note": "aggregate paragraph index of both papers (duplicate view, no DOI)",
+ "paragraphs": [
+  {
+   "paragraph_id": "m-001",
+   "text": "Argyrodite solid electrolytes are promising for all-solid-state batteries, but reported ionic conductivities vary by more than an order of magnitude between laboratories. Here we report argyrodite Li6PS5Cl (LPSC) pellets prepared by a two-step sintering protocol (TSSP). The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent.",
+   "origin_file": "P1",
+   "section": "Abstract"
+  },
+  {
+   "paragraph_id": "m-002",
+   "text": "We propose that the discrepancy arises from grain-boundary resistance rather than from bulk transport, and we compare pellets sintered at 500 C and at 650 C. The 650 C pellets show a lower grain-boundary resistance and a higher total conductivity.",
+   "origin_file": "P1",
+   "section": "Results"
+  },
+  {
+   "paragraph_id": "m-003",
+   "text": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer. Rietveld refinement gave a cubic argyrodite phase with lattice parameter a = 9.86 angstrom.",
+   "origin_file": "P1",
+   "section": "Methods"
+  },
+  {
+   "paragraph_id": "m-004",
+   "text": "Electrochemical impedance spectroscopy (EIS) was performed between 1 MHz and 0.1 Hz at 25 C. The Nyquist plots were fitted with an equivalent circuit, and the bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1.",
+   "origin_file": "P1",
+   "section": "Methods"
+  },
+  {
+   "paragraph_id": "m-005",
+   "text": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+   "origin_file": "P1",
+   "section": "Discussion"
+  },
+  {
+   "paragraph_id": "m-006",
+   "text": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C.",
+   "origin_file": "P1",
+   "section": "Discussion"
+  },
+  {
+   "paragraph_id": "m-007",
+   "text": "External validation of argyrodite electrolytes is scarce. We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) and measured the ionic conductivity by EIS at 25 C.",
+   "origin_file": "P2",
+   "section": "Introduction"
+  },
+  {
+   "paragraph_id": "m-008",
+   "text": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023).",
+   "origin_file": "P2",
+   "section": "Results"
+  },
+  {
+   "paragraph_id": "m-009",
+   "text": "XRD analysis showed a minor Li2S impurity phase in every pellet from lot 21-044, whereas the original report described single-phase pellets.",
+   "origin_file": "P2",
+   "section": "Results"
+  },
+  {
+   "paragraph_id": "m-010",
+   "text": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1.",
+   "origin_file": "P2",
+   "section": "Results"
+  },
+  {
+   "paragraph_id": "m-011",
+   "text": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport. However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+   "origin_file": "P2",
+   "section": "Discussion"
+  },
+  {
+   "paragraph_id": "m-012",
+   "text": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+   "origin_file": "P2",
+   "section": "Discussion"
+  }
+ ]
+}

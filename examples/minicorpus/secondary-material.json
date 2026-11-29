@@ -1,0 +1,42 @@
+{
+ "paper_id": "P2",
+ "doi": "10.5555/demo.2024.002",
+ "title": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+ "authors": [
+  "H. Wong"
+ ],
+ "license": "CC0-1.0 (text written for this demo)",
+ "source_kind": "synthetic_demo",
+ "paragraphs": [
+  {
+   "paragraph_id": "q-001",
+   "section": "Introduction",
+   "text": "External validation of argyrodite electrolytes is scarce. We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) and measured the ionic conductivity by EIS at 25 C."
+  },
+  {
+   "paragraph_id": "q-002",
+   "section": "Results",
+   "text": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023)."
+  },
+  {
+   "paragraph_id": "q-003",
+   "section": "Results",
+   "text": "XRD analysis showed a minor Li2S impurity phase in every pellet from lot 21-044, whereas the original report described single-phase pellets."
+  },
+  {
+   "paragraph_id": "q-004",
+   "section": "Results",
+   "text": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1."
+  },
+  {
+   "paragraph_id": "q-005",
+   "section": "Discussion",
+   "text": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport. However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation."
+  },
+  {
+   "paragraph_id": "q-006",
+   "section": "Discussion",
+   "text": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification."
+  }
+ ]
+}

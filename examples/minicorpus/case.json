@@ -1,0 +1,20 @@
+{
+ "case_id": "demo-minicorpus-001",
+ "task": "build an evidence-bound literature knowledge graph from the two papers, resolve cross-paper aliases, answer at least three real queries, and keep same-name/different-instance objects separate",
+ "inputs": {
+  "primary": "primary-material.json",
+  "secondary": "secondary-material.json",
+  "index": "material.json",
+  "manifest": "corpus-manifest.json"
+ },
+ "output_contract": {
+  "case_id": "stable identifier of the case",
+  "status": "success | partial | failed",
+  "graph": "entities, relations, observations with paragraph-level evidence",
+  "queries": "at least three executed queries with results and evidence",
+  "alias_resolution": "merge decisions with justification and explicit non-merges",
+  "uncertainty": "not reported, undetermined and conflicting items",
+  "change_records": "what was added, merged or kept apart"
+ },
+ "position_rule": "paragraph ids only; this package has no PDF page numbers"
+}

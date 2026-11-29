@@ -1,0 +1,382 @@
+{
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "Literature knowledge graph case result",
+ "type": "object",
+ "required": [
+  "case_id",
+  "status",
+  "entities",
+  "relations",
+  "queries",
+  "uncertainty"
+ ],
+ "properties": {
+  "case_id": {
+   "type": "string"
+  },
+  "status": {
+   "enum": [
+    "success",
+    "partial",
+    "failed"
+   ]
+  },
+  "status_reasons": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "generated_at": {
+   "type": "string"
+  },
+  "skill_version": {
+   "type": "string"
+  },
+  "runtime": {
+   "type": "object",
+   "properties": {
+    "model_requests": {
+     "type": "integer"
+    },
+    "network": {
+     "type": "boolean"
+    },
+    "deterministic": {
+     "type": "boolean"
+    }
+   }
+  },
+  "inputs": {
+   "type": "object"
+  },
+  "graph": {
+   "type": "object",
+   "properties": {
+    "stats": {
+     "type": "object"
+    },
+    "files": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "entities": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "type",
+     "canonical",
+     "papers"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^E:[A-Z]{2}:"
+     },
+     "type": {
+      "enum": [
+       "Researcher",
+       "Material",
+       "Method",
+       "Task",
+       "Metric",
+       "Dataset",
+       "Conclusion",
+       "ExternalWork",
+       "Paper"
+      ]
+     },
+     "canonical": {
+      "type": "string"
+     },
+     "surface_forms": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "papers": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "n_mentions": {
+      "type": "integer"
+     },
+     "merge_scope": {
+      "type": "string"
+     },
+     "instance_identity": {
+      "type": "string"
+     },
+     "first_seen": {
+      "type": "object",
+      "properties": {
+       "paper_id": {
+        "type": "string"
+       },
+       "paragraph_id": {
+        "type": "string"
+       },
+       "quote": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   }
+  },
+  "relations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "edge_id",
+     "subject",
+     "predicate",
+     "object",
+     "evidence_type"
+    ],
+    "properties": {
+     "edge_id": {
+      "type": "string"
+     },
+     "subject": {
+      "type": "string"
+     },
+     "predicate": {
+      "enum": [
+       "uses",
+       "prepared_by",
+       "evaluated_on",
+       "measures",
+       "outperforms",
+       "supports",
+       "contradicts",
+       "part_of",
+       "variant_of",
+       "cites",
+       "reports",
+       "same_as_candidate",
+       "distinct_from"
+      ]
+     },
+     "object": {
+      "type": "string"
+     },
+     "direction": {
+      "type": "string"
+     },
+     "evidence_type": {
+      "enum": [
+       "direct",
+       "cited",
+       "speculative",
+       "tabulated",
+       "policy",
+       "undetermined"
+      ]
+     },
+     "asserted_by_this_paper": {
+      "type": "boolean"
+     },
+     "conditions": {
+      "type": "array"
+     },
+     "value": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "unit": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "paper_id",
+        "paragraph_id",
+        "quote"
+       ],
+       "properties": {
+        "paper_id": {
+         "type": "string"
+        },
+        "paragraph_id": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "undetermined": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "observations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "observation_id",
+     "paper_id",
+     "paragraph_id",
+     "metric_entity",
+     "value"
+    ],
+    "properties": {
+     "observation_id": {
+      "type": "string"
+     },
+     "paper_id": {
+      "type": "string"
+     },
+     "paragraph_id": {
+      "type": "string"
+     },
+     "metric_entity": {
+      "type": "string"
+     },
+     "value": {
+      "type": "string"
+     },
+     "unit": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "conditions": {
+      "type": "array"
+     },
+     "attribution": {
+      "enum": [
+       "self",
+       "cited"
+      ]
+     },
+     "quote": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "queries": {
+   "type": "array",
+   "minItems": 0,
+   "items": {
+    "type": "object",
+    "required": [
+     "query_id",
+     "status",
+     "answer"
+    ],
+    "properties": {
+     "query_id": {
+      "type": "string"
+     },
+     "status": {
+      "enum": [
+       "answered",
+       "no_evidence",
+       "partial"
+      ]
+     },
+     "answer": {
+      "type": "string"
+     },
+     "evidence": {
+      "type": "array"
+     },
+     "unanswerable": {
+      "type": "array"
+     },
+     "subgraph": {
+      "type": "object"
+     }
+    }
+   }
+  },
+  "alias_resolution": {
+   "type": "object",
+   "properties": {
+    "merges": {
+     "type": "array"
+    },
+    "non_merges": {
+     "type": "array"
+    },
+    "candidates": {
+     "type": "array"
+    }
+   }
+  },
+  "incremental_update": {
+   "type": "object"
+  },
+  "uncertainty": {
+   "type": "object",
+   "required": [
+    "not_reported",
+    "undetermined",
+    "conflicts",
+    "limitations"
+   ],
+   "properties": {
+    "not_reported": {
+     "type": "array"
+    },
+    "undetermined": {
+     "type": "array"
+    },
+    "conflicts": {
+     "type": "array"
+    },
+    "divergences": {
+     "type": "array"
+    },
+    "limitations": {
+     "type": "array"
+    }
+   }
+  },
+  "change_records": {
+   "type": "array"
+  },
+  "validation": {
+   "type": "object"
+  },
+  "self_check": {
+   "type": "object"
+  },
+  "contract_echo": {
+   "type": "object"
+  },
+  "summary": {
+   "type": "object"
+  }
+ },
+ "additionalProperties": true
+}
