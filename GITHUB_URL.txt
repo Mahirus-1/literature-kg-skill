@@ -1,4 +1,2 @@
-NOT_SET
-# 第一行必须是公开可访问的 GitHub 仓库 / 目录 / 文件链接（未登录浏览器可打开）。
-# 未填写时本项按缺交处理（0 分）；请勿填入无法访问的链接。
-# 第二行可选：本次提交目录中的相对文件路径，例如 SKILL.md
+https://github.com/Mahirus-1/literature-kg-skill
+SKILL.md
