@@ -22,9 +22,15 @@
 # 一条命令跑完一个案例（默认 /input -> /app/output）
 python3 scripts/run_case.py --input /input --out /app/output
 
+# 等价入口（平台 bundle 约定在 src/ 下找 entrypoint，此文件只转发参数）
+python3 src/reproduce.py --input /input --out /app/output
+
 # 用示例语料验证安装是否正常
 python3 tests/smoke_test.py
 ```
+
+纯标准库实现，无第三方依赖（见 `requirements.txt`）；`Dockerfile` 固定为
+`python:3.11-slim`，只用于复现运行时。
 
 示例语料（`examples/minicorpus/`）是**合成文本**，不是真实论文，DOI 使用保留前缀
 `10.5555` 且不指向任何真实资源；它的作用是覆盖四个硬情形：同名不同样品、跨篇缩写、

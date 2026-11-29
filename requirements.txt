@@ -1,0 +1,11 @@
+# No third-party dependencies.
+#
+# Everything in this skill runs on the CPython standard library alone
+# (3.9+; developed and tested on 3.11): json, re, csv, glob, hashlib,
+# argparse, subprocess, zipfile, xml.etree.ElementTree, unicodedata.
+#
+# Install: nothing to install. Run:
+#   python3 scripts/run_case.py --input /input --out /app/output
+#
+# Optional, only for reading PDF input without a text layer:
+#   pdftotext (poppler-utils) or pypdf
