@@ -393,7 +393,10 @@ def main():
         json.dump(validation, fh, ensure_ascii=False, indent=1)
     with open(os.path.join(out, "result.md"), "w", encoding="utf-8") as fh:
         fh.write(render_markdown(result))
-    with open(os.path.join(out, "run.log"), "w", encoding="utf-8") as fh:
+    # named .jsonl, not .log: the platform's bundle intake treats everything under
+    # results/ as a "skill resource" and rejects unknown extensions, so a .log
+    # here fails the whole package before it is ever run.
+    with open(os.path.join(out, "run_log.jsonl"), "w", encoding="utf-8") as fh:
         for r in log:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
 
