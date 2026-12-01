@@ -67,7 +67,7 @@ python3 tests/smoke_test.py
   queries/                 每个查询的结果、子图、证据、无法回答项
   validation_report.json   逐字引文校验结果
   update_log.json          增量更新的 ID 稳定性与冲突明细
-  run.log                  每一步的机器可读记录
+  run_log.jsonl            每一步的机器可读记录
 ```
 
 ## 目录
