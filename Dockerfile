@@ -1,10 +1,11 @@
 FROM python:3.11-slim
 
-# The skill has no third-party dependencies (see requirements.txt); the image is
-# pinned only so the runtime is reproducible.
-WORKDIR /app
-COPY . /app/submission
-WORKDIR /app/submission
+# No third-party packages (see requirements.txt); the image is pinned only so
+# the runtime is reproducible.
+WORKDIR /w
+COPY . .
 
-# Same contract the evaluator uses: read /input, write /app/output.
-CMD ["python3", "scripts/run_case.py", "--input", "/input", "--out", "/app/output"]
+# Same entry point the manifest declares. src/reproduce.py chdirs to the bundle
+# root and falls back to the packaged corpus, so this runs with or without an
+# /input mount.
+CMD ["python3", "src/reproduce.py"]
