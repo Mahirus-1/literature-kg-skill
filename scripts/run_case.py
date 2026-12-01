@@ -60,6 +60,21 @@ def _now():
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
+def _show_path(p):
+    """Path as it should appear in a shipped result.
+
+    A bundle must not record the machine it was built on, so a path inside the
+    working directory is printed relative to it; anything outside stays absolute.
+    """
+    try:
+        rel = os.path.relpath(p, os.getcwd())
+    except ValueError:                      # different drive on Windows
+        return os.path.abspath(p).replace("\\", "/")
+    if rel.startswith(".."):
+        return os.path.abspath(p).replace("\\", "/")
+    return rel.replace("\\", "/")
+
+
 def _read_case(root):
     for name in ("case.json", "task.json", "meta.json"):
         p = os.path.join(root, name)
@@ -306,7 +321,7 @@ def main():
                     "deterministic": True,
                     "note": "all extraction, validation and querying is rule-based and re-runnable"},
         "inputs": {
-            "dir": os.path.abspath(args.input),
+            "dir": _show_path(args.input),
             "case_file": os.path.basename(case_path) if case_path else None,
             "task_file": os.path.basename(task_path) if task_path else None,
             "material_files": [os.path.basename(f) for f in files],
@@ -385,7 +400,7 @@ def main():
     print(json.dumps({"status": status, "case_id": case_id,
                       "stats": graph["stats"],
                       "validation_ok": validation["ok"],
-                      "out": os.path.abspath(out)}, ensure_ascii=False))
+                      "out": _show_path(out)}, ensure_ascii=False))
     return 0 if status != "failed" else 2
 
 
