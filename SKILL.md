@@ -91,7 +91,7 @@ python3 scripts/kg_export.py --graph /app/output/graph.json --out /app/output
 | `validation_report.json` | 逐字引文校验的错误与告警 |
 | `update_log.json` | 增量更新的 ID 稳定性、新增/合并/分离/冲突明细 |
 | `result.md` | 一页人读摘要 |
-| `run.log` | 每一步的机器可读记录 |
+| `run_log.jsonl` | 每一步的机器可读记录 |
 
 ## Agent 拿到一个案例时的动作清单
 
