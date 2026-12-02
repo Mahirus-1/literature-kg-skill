@@ -1,0 +1,15 @@
+{
+ "ok": true,
+ "strict": false,
+ "stats": {
+  "n_mentions": 64,
+  "n_mentions_checked": 64,
+  "n_relations": 33,
+  "n_entities": 37,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors_by_code": {}
+ },
+ "errors": [],
+ "warnings": []
+}

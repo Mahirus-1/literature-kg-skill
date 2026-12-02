@@ -1,5 +1,5 @@
 {
- "note": "SYNTHETIC DEMO CORPUS. Not real publications. DOIs use the reserved 10.5555 prefix and resolve nowhere. The text was written to exercise the hard cases of the task: same name / different physical sample, cross-paper abbreviation, cited attribution, contradicting interpretation.",
+ "note": "SYNTHETIC DEMO CORPUS. Not real publications. DOIs use the reserved 10.5555 prefix and resolve nowhere. The text was written to exercise the hard cases of the task: same name / different physical sample, cross-paper abbreviation, cited attribution, contradicting interpretation, and the relation types the task names (uses, evaluated_on, outperforms, supports, contradicts, part_of, variant_of).",
  "papers": [
   {
    "source_id": "P1",
@@ -11,8 +11,8 @@
    ],
    "license": "CC0-1.0 (text written for this demo)",
    "file": "primary-material.json",
-   "source_sha256": "ca79585b023f50f354e45e2cf4bf374f28b07bb51be48630e4e3108a8363befa",
-   "n_paragraphs": 6
+   "source_sha256": "1795d5c1d688377e55b0cd30f2eefa4ab357baf1fb4acfd60150a45541b21c7b",
+   "n_paragraphs": 10
   },
   {
    "source_id": "P2",
@@ -23,10 +23,10 @@
    ],
    "license": "CC0-1.0 (text written for this demo)",
    "file": "secondary-material.json",
-   "source_sha256": "b61c11f1dbdd926bb28095e8a910ea8e7d0f2170a0c5a346634b84fde32455f6",
-   "n_paragraphs": 6
+   "source_sha256": "ce09d8d17743516c8388617b2fd367f1d85e911a3c1b1039aa9396dce49fc765",
+   "n_paragraphs": 10
   }
  ],
  "root_doi": "10.5555/demo.2023.001",
- "root_doi_note": "The root DOI/title/authors belong to P1 only. They must not be copied onto P2."
+ "root_doi_note": "root DOI/title/authors belong to the first paper only; do not carry them onto the second"
 }

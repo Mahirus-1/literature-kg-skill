@@ -1,0 +1,694 @@
+{
+ "status": "answered",
+ "answer": "按篇统计：P1 (10.5555/demo.2023.001): 10 段, 21 实体 (Conclusion=4, Dataset=1, ExternalWork=1, Material=2, Method=8, Metric=2, Researcher=1, Task=2), 15 条关系, 证据覆盖 100%；P2 (10.5555/demo.2024.002): 10 段, 17 实体 (Conclusion=5, Dataset=1, ExternalWork=1, Material=2, Method=7, Metric=1), 14 条关系, 证据覆盖 100%",
+ "detail": {
+  "P1": {
+   "doi": "10.5555/demo.2023.001",
+   "title": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "n_paragraphs": 10,
+   "n_entities": 21,
+   "by_type": {
+    "Conclusion": 4,
+    "Dataset": 1,
+    "ExternalWork": 1,
+    "Material": 2,
+    "Method": 8,
+    "Metric": 2,
+    "Researcher": 1,
+    "Task": 2
+   },
+   "n_relations": 15,
+   "entities_with_quote": 21,
+   "coverage": 1.0
+  },
+  "P2": {
+   "doi": "10.5555/demo.2024.002",
+   "title": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "n_paragraphs": 10,
+   "n_entities": 17,
+   "by_type": {
+    "Conclusion": 5,
+    "Dataset": 1,
+    "ExternalWork": 1,
+    "Material": 2,
+    "Method": 7,
+    "Metric": 1
+   },
+   "n_relations": 14,
+   "entities_with_quote": 17,
+   "coverage": 1.0
+  }
+ },
+ "subgraph": {
+  "nodes": [
+   "E:CO:activation-energy-determination-and-long-ter@P1",
+   "E:CO:here-we-report-argyrodite-li6ps5cl-pellets-p@P1",
+   "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+   "E:CO:we-conclude-that-grain-boundary-engineering@P1",
+   "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+   "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+   "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "E:CO:zhang-et-al-reported-a-conductivity-of-4-5-m@P1",
+   "E:EW:zhang-et-al@P1",
+   "E:EW:zhang-et-al@P2",
+   "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe"
+  ],
+  "edges": [
+   {
+    "edge_id": "R:re:420bf691",
+    "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+    "predicate": "reports",
+    "object": "E:CO:here-we-report-argyrodite-li6ps5cl-pellets-p@P1",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P1",
+      "paragraph_id": "p-001",
+      "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+      "sentence": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+      "span": [
+       171,
+       263
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:re:15d983dc",
+    "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+    "predicate": "reports",
+    "object": "E:CO:we-conclude-that-grain-boundary-engineering@P1",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P1",
+      "paragraph_id": "p-008",
+      "quote": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+      "sentence": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+      "span": [
+       0,
+       141
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:re:67dfef1c",
+    "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+    "predicate": "reports",
+    "object": "E:CO:zhang-et-al-reported-a-conductivity-of-4-5-m@P1",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [
+     {
+      "type": "condition",
+      "text": "at 700 C",
+      "span": [
+       134,
+       142
+      ]
+     }
+    ],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P1",
+      "paragraph_id": "p-009",
+      "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+      "sentence": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+      "span": [
+       0,
+       189
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:ci:19fe0bb2",
+    "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+    "predicate": "cites",
+    "object": "E:EW:zhang-et-al@P1",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P1",
+      "paragraph_id": "p-009",
+      "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+      "sentence": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+      "span": [
+       0,
+       12
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:re:259aad90",
+    "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+    "predicate": "reports",
+    "object": "E:CO:activation-energy-determination-and-long-ter@P1",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P1",
+      "paragraph_id": "p-010",
+      "quote": "Activation energy determination and long-term cycling were not performed, and we report no value for either.",
+      "sentence": "Activation energy determination and long-term cycling were not performed, and we report no value for either.",
+      "span": [
+       119,
+       227
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:ci:66574e37",
+    "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+    "predicate": "cites",
+    "object": "E:EW:zhang-et-al@P2",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-002",
+      "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+      "sentence": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+      "span": [
+       123,
+       135
+      ]
+     },
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-004",
+      "quote": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023).",
+      "sentence": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023).",
+      "span": [
+       119,
+       131
+      ]
+     },
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-007",
+      "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+      "sentence": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+      "span": [
+       0,
+       12
+      ]
+     },
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-008",
+      "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+      "sentence": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+      "span": [
+       155,
+       167
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:re:d601c606",
+    "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+    "predicate": "reports",
+    "object": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-007",
+      "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+      "sentence": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+      "span": [
+       0,
+       76
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:re:a17c9aa2",
+    "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+    "predicate": "reports",
+    "object": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-007",
+      "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+      "sentence": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+      "span": [
+       86,
+       236
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:re:5ee5eae1",
+    "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+    "predicate": "reports",
+    "object": "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-008",
+      "quote": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed.",
+      "sentence": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed.",
+      "span": [
+       0,
+       92
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:re:2923df0a",
+    "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+    "predicate": "reports",
+    "object": "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-008",
+      "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+      "sentence": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+      "span": [
+       93,
+       265
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:re:37585360",
+    "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+    "predicate": "reports",
+    "object": "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [],
+    "value": null,
+    "unit": null,
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.9,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-010",
+      "quote": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+      "sentence": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+      "span": [
+       0,
+       205
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   }
+  ]
+ },
+ "query_id": "Q-inventory",
+ "preset": "inventory",
+ "query": "每篇论文分别抽到了哪些实体与关系，证据覆盖到什么程度",
+ "executed_against": "graph.json",
+ "evidence": [
+  {
+   "edge_id": "R:re:420bf691",
+   "predicate": "reports",
+   "subject": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "object": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+   "paper_id": "P1",
+   "paragraph_id": "p-001",
+   "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP)."
+  },
+  {
+   "edge_id": "R:re:15d983dc",
+   "predicate": "reports",
+   "subject": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "object": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+   "paper_id": "P1",
+   "paragraph_id": "p-008",
+   "quote": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature."
+  },
+  {
+   "edge_id": "R:re:67dfef1c",
+   "predicate": "reports",
+   "subject": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "object": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "paper_id": "P1",
+   "paragraph_id": "p-009",
+   "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce."
+  },
+  {
+   "edge_id": "R:ci:19fe0bb2",
+   "predicate": "cites",
+   "subject": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "object": "Zhang et al.",
+   "paper_id": "P1",
+   "paragraph_id": "p-009",
+   "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce."
+  },
+  {
+   "edge_id": "R:re:259aad90",
+   "predicate": "reports",
+   "subject": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "object": "Activation energy determination and long-term cycling were not performed, and we report no value for either.",
+   "paper_id": "P1",
+   "paragraph_id": "p-010",
+   "quote": "Activation energy determination and long-term cycling were not performed, and we report no value for either."
+  },
+  {
+   "edge_id": "R:ci:66574e37",
+   "predicate": "cites",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "Zhang et al.",
+   "paper_id": "P2",
+   "paragraph_id": "q-002",
+   "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C."
+  },
+  {
+   "edge_id": "R:ci:66574e37",
+   "predicate": "cites",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "Zhang et al.",
+   "paper_id": "P2",
+   "paragraph_id": "q-004",
+   "quote": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023)."
+  },
+  {
+   "edge_id": "R:ci:66574e37",
+   "predicate": "cites",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "Zhang et al.",
+   "paper_id": "P2",
+   "paragraph_id": "q-007",
+   "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport."
+  },
+  {
+   "edge_id": "R:ci:66574e37",
+   "predicate": "cites",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "Zhang et al.",
+   "paper_id": "P2",
+   "paragraph_id": "q-008",
+   "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit."
+  },
+  {
+   "edge_id": "R:re:d601c606",
+   "predicate": "reports",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "paper_id": "P2",
+   "paragraph_id": "q-007",
+   "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport."
+  },
+  {
+   "edge_id": "R:re:a17c9aa2",
+   "predicate": "reports",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+   "paper_id": "P2",
+   "paragraph_id": "q-007",
+   "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation."
+  },
+  {
+   "edge_id": "R:re:5ee5eae1",
+   "predicate": "reports",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed.",
+   "paper_id": "P2",
+   "paragraph_id": "q-008",
+   "quote": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed."
+  },
+  {
+   "edge_id": "R:re:2923df0a",
+   "predicate": "reports",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+   "paper_id": "P2",
+   "paragraph_id": "q-008",
+   "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit."
+  },
+  {
+   "edge_id": "R:re:37585360",
+   "predicate": "reports",
+   "subject": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "object": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+   "paper_id": "P2",
+   "paragraph_id": "q-010",
+   "quote": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "E:CO:activation-energy-determination-and-long-ter@P1",
+   "type": "Conclusion",
+   "canonical": "Activation energy determination and long-term cycling were not performed, and we report no value for either.",
+   "papers": [
+    "P1"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:CO:here-we-report-argyrodite-li6ps5cl-pellets-p@P1",
+   "type": "Conclusion",
+   "canonical": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+   "papers": [
+    "P1"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "type": "Conclusion",
+   "canonical": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+   "type": "Conclusion",
+   "canonical": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:CO:we-conclude-that-grain-boundary-engineering@P1",
+   "type": "Conclusion",
+   "canonical": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+   "papers": [
+    "P1"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+   "type": "Conclusion",
+   "canonical": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+   "type": "Conclusion",
+   "canonical": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed.",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "type": "Conclusion",
+   "canonical": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:CO:zhang-et-al-reported-a-conductivity-of-4-5-m@P1",
+   "type": "Conclusion",
+   "canonical": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "papers": [
+    "P1"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:EW:zhang-et-al@P1",
+   "type": "ExternalWork",
+   "canonical": "Zhang et al.",
+   "papers": [
+    "P1"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  },
+  {
+   "id": "E:EW:zhang-et-al@P2",
+   "type": "ExternalWork",
+   "canonical": "Zhang et al.",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 4
+  },
+  {
+   "id": "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "type": "Paper",
+   "canonical": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 0
+  },
+  {
+   "id": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+   "type": "Paper",
+   "canonical": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "papers": [
+    "P1"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 0
+  }
+ ]
+}

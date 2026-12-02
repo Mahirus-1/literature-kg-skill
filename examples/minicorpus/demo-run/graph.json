@@ -1,0 +1,4064 @@
+{
+ "schema_version": "1.0",
+ "built_at": "2026-12-02T14:14:31+00:00",
+ "papers": {
+  "P1": {
+   "source_id": "P1",
+   "doi": "10.5555/demo.2023.001",
+   "title": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "authors": [
+    "L. Zhang",
+    "M. Ito"
+   ],
+   "license": "CC0-1.0 (text written for this demo)",
+   "files": [
+    "primary-material.json"
+   ],
+   "n_paragraphs": 10
+  },
+  "P2": {
+   "source_id": "P2",
+   "doi": "10.5555/demo.2024.002",
+   "title": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "authors": [
+    "H. Wong"
+   ],
+   "license": "CC0-1.0 (text written for this demo)",
+   "files": [
+    "secondary-material.json"
+   ],
+   "n_paragraphs": 10
+  }
+ },
+ "entities": [
+  {
+   "id": "E:CO:here-we-report-argyrodite-li6ps5cl-pellets-p@P1",
+   "type": "Conclusion",
+   "canonical": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+   "surface_forms": [
+    "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP)."
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-001",
+    "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP)."
+   }
+  },
+  {
+   "id": "E:CO:we-conclude-that-grain-boundary-engineering@P1",
+   "type": "Conclusion",
+   "canonical": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+   "surface_forms": [
+    "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature."
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-008",
+    "quote": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature."
+   }
+  },
+  {
+   "id": "E:CO:zhang-et-al-reported-a-conductivity-of-4-5-m@P1",
+   "type": "Conclusion",
+   "canonical": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "surface_forms": [
+    "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce."
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-009",
+    "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce."
+   }
+  },
+  {
+   "id": "E:CO:activation-energy-determination-and-long-ter@P1",
+   "type": "Conclusion",
+   "canonical": "Activation energy determination and long-term cycling were not performed, and we report no value for either.",
+   "surface_forms": [
+    "Activation energy determination and long-term cycling were not performed, and we report no value for either."
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-010",
+    "quote": "Activation energy determination and long-term cycling were not performed, and we report no value for either."
+   }
+  },
+  {
+   "id": "E:DA:icsd@P1",
+   "type": "Dataset",
+   "canonical": "ICSD",
+   "surface_forms": [
+    "ICSD"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-004",
+    "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database."
+   }
+  },
+  {
+   "id": "E:EW:zhang-et-al@P1",
+   "type": "ExternalWork",
+   "canonical": "Zhang et al.",
+   "surface_forms": [
+    "Zhang et al."
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-009",
+    "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce."
+   }
+  },
+  {
+   "id": "E:MA:li6ps5cl@P1",
+   "type": "Material",
+   "canonical": "Li6PS5Cl",
+   "surface_forms": [
+    "Li6PS5Cl"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 5,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-001",
+    "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP)."
+   }
+  },
+  {
+   "id": "E:MA:li2s@P1",
+   "type": "Material",
+   "canonical": "Li2S",
+   "surface_forms": [
+    "Li2S"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-004",
+    "quote": "Rietveld refinement gave a cubic argyrodite phase with lattice parameter a = 9.86 angstrom and no detectable Li2S reflection."
+   }
+  },
+  {
+   "id": "E:ME:two-step-sintering-protocol",
+   "type": "Method",
+   "canonical": "two-step sintering protocol",
+   "surface_forms": [
+    "two-step sintering protocol",
+    "TSSP"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 4,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-001",
+    "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP)."
+   }
+  },
+  {
+   "id": "E:ME:conventional-sintering-protocol",
+   "type": "Method",
+   "canonical": "conventional sintering protocol",
+   "surface_forms": [
+    "conventional sintering protocol"
+   ],
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "n_mentions": 2,
+   "merge_scope": "definition_only",
+   "instance_identity": "not_verified",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-003",
+    "quote": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control."
+   },
+   "merge_caveat": "same generic method term; the trained model, sample and experimental condition are not verified identical"
+  },
+  {
+   "id": "E:ME:of-the-conventional-sintering-protocol",
+   "type": "Method",
+   "canonical": "of the conventional sintering protocol",
+   "surface_forms": [
+    "of the conventional sintering protocol"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-003",
+    "quote": "The two-step sintering protocol is a variant of the conventional sintering protocol."
+   }
+  },
+  {
+   "id": "E:ME:the-conventional-sintering-protocol",
+   "type": "Method",
+   "canonical": "the conventional sintering protocol",
+   "surface_forms": [
+    "the conventional sintering protocol"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-003",
+    "quote": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control."
+   }
+  },
+  {
+   "id": "E:ME:x-ray-diffraction",
+   "type": "Method",
+   "canonical": "X-ray diffraction",
+   "surface_forms": [
+    "X-ray diffraction",
+    "XRD"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 2,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-004",
+    "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database."
+   }
+  },
+  {
+   "id": "E:ME:bruker-d8-diffractometer",
+   "type": "Method",
+   "canonical": "Bruker D8 diffractometer",
+   "surface_forms": [
+    "Bruker D8 diffractometer"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-004",
+    "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database."
+   }
+  },
+  {
+   "id": "E:ME:electrochemical-impedance-spectroscopy",
+   "type": "Method",
+   "canonical": "Electrochemical impedance spectroscopy",
+   "surface_forms": [
+    "Electrochemical impedance spectroscopy",
+    "EIS"
+   ],
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "n_mentions": 4,
+   "merge_scope": "definition_only",
+   "instance_identity": "not_verified",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-005",
+    "quote": "Electrochemical impedance spectroscopy (EIS) was performed between 1 MHz and 0.1 Hz at 25 C."
+   },
+   "merge_caveat": "same generic method term; the trained model, sample and experimental condition are not verified identical"
+  },
+  {
+   "id": "E:ME:outperformed-the-conventional-sintering-prot",
+   "type": "Method",
+   "canonical": "outperformed the conventional sintering protocol",
+   "surface_forms": [
+    "outperformed the conventional sintering protocol"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-007",
+    "quote": "Across the 120-pellet cohort, the two-step sintering protocol outperformed the conventional sintering protocol by 28 percent in total conductivity at 25 C, and the improvement persisted after 14 days of storage."
+   }
+  },
+  {
+   "id": "E:MI:conductivity",
+   "type": "Metric",
+   "canonical": "conductivity",
+   "surface_forms": [
+    "conductivity"
+   ],
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "n_mentions": 12,
+   "merge_scope": "definition_only",
+   "instance_identity": "not_verified",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-001",
+    "quote": "The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent."
+   },
+   "merge_caveat": "same metric definition; operationalisation, split and reporting threshold are not verified identical"
+  },
+  {
+   "id": "E:MI:purity",
+   "type": "Metric",
+   "canonical": "purity",
+   "surface_forms": [
+    "purity"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-001",
+    "quote": "The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent."
+   }
+  },
+  {
+   "id": "E:RS:zhang@P1",
+   "type": "Researcher",
+   "canonical": "Zhang",
+   "surface_forms": [
+    "Zhang"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-009",
+    "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce."
+   }
+  },
+  {
+   "id": "E:TA:and-conductivity-estimation",
+   "type": "Task",
+   "canonical": "and conductivity estimation",
+   "surface_forms": [
+    "and conductivity estimation"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-002",
+    "quote": "Prior reports disagree on whether the bottleneck sits in the bulk or at the grain boundaries, which makes phase identification and conductivity estimation the two tasks every study has to settle first."
+   }
+  },
+  {
+   "id": "E:TA:and-phase-identification",
+   "type": "Task",
+   "canonical": "and phase identification",
+   "surface_forms": [
+    "and phase identification"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "p-004",
+    "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database."
+   }
+  },
+  {
+   "id": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+   "type": "Paper",
+   "canonical": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity",
+   "surface_forms": [
+    "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity"
+   ],
+   "papers": [
+    "P1"
+   ],
+   "n_mentions": 0,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P1",
+    "paragraph_id": "manifest",
+    "quote": "Two-step sintering of argyrodite Li6PS5Cl pellets with high ionic conductivity"
+   },
+   "doi": "10.5555/demo.2023.001",
+   "authors": [
+    "L. Zhang",
+    "M. Ito"
+   ],
+   "license": "CC0-1.0 (text written for this demo)"
+  },
+  {
+   "id": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "type": "Conclusion",
+   "canonical": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "surface_forms": [
+    "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport."
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-007",
+    "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport."
+   }
+  },
+  {
+   "id": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "type": "Conclusion",
+   "canonical": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+   "surface_forms": [
+    "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation."
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-007",
+    "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation."
+   }
+  },
+  {
+   "id": "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+   "type": "Conclusion",
+   "canonical": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed.",
+   "surface_forms": [
+    "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed."
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-008",
+    "quote": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed."
+   }
+  },
+  {
+   "id": "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+   "type": "Conclusion",
+   "canonical": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+   "surface_forms": [
+    "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit."
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-008",
+    "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit."
+   }
+  },
+  {
+   "id": "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+   "type": "Conclusion",
+   "canonical": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+   "surface_forms": [
+    "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification."
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-010",
+    "quote": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification."
+   }
+  },
+  {
+   "id": "E:DA:icsd@P2",
+   "type": "Dataset",
+   "canonical": "ICSD",
+   "surface_forms": [
+    "ICSD"
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-003",
+    "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used."
+   }
+  },
+  {
+   "id": "E:EW:zhang-et-al@P2",
+   "type": "ExternalWork",
+   "canonical": "Zhang et al.",
+   "surface_forms": [
+    "Zhang et al."
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 4,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-002",
+    "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C."
+   }
+  },
+  {
+   "id": "E:MA:li6ps5cl@P2",
+   "type": "Material",
+   "canonical": "Li6PS5Cl",
+   "surface_forms": [
+    "Li6PS5Cl"
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 4,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-001",
+    "quote": "The literature reports conductivities for Li6PS5Cl that assume phase-pure starting powder, while commercial powder arrives with a supplier certificate and little else."
+   }
+  },
+  {
+   "id": "E:MA:li2s@P2",
+   "type": "Material",
+   "canonical": "Li2S",
+   "surface_forms": [
+    "Li2S"
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-005",
+    "quote": "XRD analysis showed a minor Li2S impurity phase in every pellet from lot 21-044, whereas the original report described single-phase pellets."
+   }
+  },
+  {
+   "id": "E:ME:same-two-step-sintering-protocol",
+   "type": "Method",
+   "canonical": "same two-step sintering protocol",
+   "surface_forms": [
+    "same two-step sintering protocol"
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-002",
+    "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C."
+   }
+  },
+  {
+   "id": "E:ME:same-rietveld-model-the-original-study",
+   "type": "Method",
+   "canonical": "same Rietveld model the original study",
+   "surface_forms": [
+    "same Rietveld model the original study"
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-003",
+    "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used."
+   }
+  },
+  {
+   "id": "E:ME:we-evaluated-x-ray-diffraction",
+   "type": "Method",
+   "canonical": "We evaluated X-ray diffraction",
+   "surface_forms": [
+    "We evaluated X-ray diffraction"
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-003",
+    "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used."
+   }
+  },
+  {
+   "id": "E:ME:the-same-rietveld-model",
+   "type": "Method",
+   "canonical": "the same Rietveld model",
+   "surface_forms": [
+    "the same Rietveld model"
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-003",
+    "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used."
+   }
+  },
+  {
+   "id": "E:ME:outperformed-the-two-step-sintering-protocol",
+   "type": "Method",
+   "canonical": "outperformed the two-step sintering protocol",
+   "surface_forms": [
+    "outperformed the two-step sintering protocol"
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 1,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "q-009",
+    "quote": "The conventional sintering protocol outperformed the two-step sintering protocol on lot 21-044 alone, which we read as a lot effect rather than a refutation of the original result."
+   }
+  },
+  {
+   "id": "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "type": "Paper",
+   "canonical": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets",
+   "surface_forms": [
+    "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets"
+   ],
+   "papers": [
+    "P2"
+   ],
+   "n_mentions": 0,
+   "merge_scope": "paper_scope",
+   "instance_identity": "single_paper",
+   "first_seen": {
+    "paper_id": "P2",
+    "paragraph_id": "manifest",
+    "quote": "Interfacial resistance limits ionic transport in commercial Li6PS5Cl pellets"
+   },
+   "doi": "10.5555/demo.2024.002",
+   "authors": [
+    "H. Wong"
+   ],
+   "license": "CC0-1.0 (text written for this demo)"
+  }
+ ],
+ "mentions": [
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-001",
+   "section": "Abstract",
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "span": [
+    197,
+    205
+   ],
+   "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P1:057d9558",
+   "entity_id": "E:MA:li6ps5cl@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-001",
+   "section": "Abstract",
+   "type": "Method",
+   "surface": "two-step sintering protocol",
+   "span": [
+    228,
+    255
+   ],
+   "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P1:3502689d",
+   "entity_id": "E:ME:two-step-sintering-protocol"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-001",
+   "section": "Abstract",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    293,
+    305
+   ],
+   "quote": "The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": "3.2",
+   "unit": "mS cm-1",
+   "value_span": [
+    309,
+    312
+   ],
+   "mention_id": "M:P1:ca9414b0",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-001",
+   "section": "Abstract",
+   "type": "Metric",
+   "surface": "purity",
+   "span": [
+    344,
+    350
+   ],
+   "quote": "The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": "98",
+   "unit": "percent",
+   "value_span": [
+    360,
+    362
+   ],
+   "mention_id": "M:P1:357f82aa",
+   "entity_id": "E:MI:purity"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-001",
+   "section": "Abstract",
+   "type": "Method",
+   "surface": "TSSP",
+   "span": [
+    257,
+    261
+   ],
+   "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "acronym_defined",
+   "mention_id": "M:P1:a0f67e4d",
+   "entity_id": "E:ME:two-step-sintering-protocol"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-001",
+   "section": "Abstract",
+   "type": "Conclusion",
+   "surface": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+   "span": [
+    171,
+    263
+   ],
+   "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "claim_sentence",
+   "attribution": "self",
+   "hedged": false,
+   "mention_id": "M:P1:bef0dd62",
+   "entity_id": "E:CO:here-we-report-argyrodite-li6ps5cl-pellets-p@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-002",
+   "section": "Introduction",
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "span": [
+    0,
+    8
+   ],
+   "quote": "Li6PS5Cl is a member of the argyrodite family, and its room-temperature transport is sensitive to the anion disorder that the synthesis route leaves behind.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P1:d160ef04",
+   "entity_id": "E:MA:li6ps5cl@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-002",
+   "section": "Introduction",
+   "type": "Task",
+   "surface": "and conductivity estimation",
+   "span": [
+    284,
+    311
+   ],
+   "quote": "Prior reports disagree on whether the bottleneck sits in the bulk or at the grain boundaries, which makes phase identification and conductivity estimation the two tasks every study has to settle first.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "task_np",
+   "mention_id": "M:P1:bbeb9c0e",
+   "entity_id": "E:TA:and-conductivity-estimation"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-002",
+   "section": "Introduction",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    288,
+    300
+   ],
+   "quote": "Prior reports disagree on whether the bottleneck sits in the bulk or at the grain boundaries, which makes phase identification and conductivity estimation the two tasks every study has to settle first.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": null,
+   "unit": null,
+   "value_span": null,
+   "mention_id": "M:P1:55a9b83c",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-003",
+   "section": "Methods",
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "span": [
+    292,
+    300
+   ],
+   "quote": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P1:5a8d7d0d",
+   "entity_id": "E:MA:li6ps5cl@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-003",
+   "section": "Methods",
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "span": [
+    363,
+    371
+   ],
+   "quote": "We prepared all pellets from a single Li6PS5Cl precursor batch so that only the thermal schedule varied.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P1:679e751a",
+   "entity_id": "E:MA:li6ps5cl@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-003",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "conventional sintering protocol",
+   "span": [
+    253,
+    284
+   ],
+   "quote": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "verb_pattern",
+   "mention_id": "M:P1:412c2477",
+   "entity_id": "E:ME:conventional-sintering-protocol"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-003",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "two-step sintering protocol",
+   "span": [
+    4,
+    31
+   ],
+   "quote": "The two-step sintering protocol is a variant of the conventional sintering protocol.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P1:0c2a9aa7",
+   "entity_id": "E:ME:two-step-sintering-protocol"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-003",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "of the conventional sintering protocol",
+   "span": [
+    45,
+    83
+   ],
+   "quote": "The two-step sintering protocol is a variant of the conventional sintering protocol.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P1:5fb973e0",
+   "entity_id": "E:ME:of-the-conventional-sintering-protocol"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-003",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "the conventional sintering protocol",
+   "span": [
+    249,
+    284
+   ],
+   "quote": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P1:60229fb1",
+   "entity_id": "E:ME:the-conventional-sintering-protocol"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-004",
+   "section": "Methods",
+   "type": "Material",
+   "surface": "Li2S",
+   "span": [
+    260,
+    264
+   ],
+   "quote": "Rietveld refinement gave a cubic argyrodite phase with lattice parameter a = 9.86 angstrom and no detectable Li2S reflection.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P1:d656f7e9",
+   "entity_id": "E:MA:li2s@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-004",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "X-ray diffraction",
+   "span": [
+    0,
+    17
+   ],
+   "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P1:011db914",
+   "entity_id": "E:ME:x-ray-diffraction"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-004",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "Bruker D8 diffractometer",
+   "span": [
+    53,
+    77
+   ],
+   "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P1:50c05fb1",
+   "entity_id": "E:ME:bruker-d8-diffractometer"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-004",
+   "section": "Methods",
+   "type": "Dataset",
+   "surface": "ICSD",
+   "span": [
+    136,
+    140
+   ],
+   "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "dataset_np",
+   "mention_id": "M:P1:71013c3b",
+   "entity_id": "E:DA:icsd@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-004",
+   "section": "Methods",
+   "type": "Task",
+   "surface": "and phase identification",
+   "span": [
+    79,
+    103
+   ],
+   "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "task_np",
+   "mention_id": "M:P1:238fd82f",
+   "entity_id": "E:TA:and-phase-identification"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-004",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "XRD",
+   "span": [
+    19,
+    22
+   ],
+   "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "acronym_defined",
+   "mention_id": "M:P1:a72b9ea4",
+   "entity_id": "E:ME:x-ray-diffraction"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-005",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "Electrochemical impedance spectroscopy",
+   "span": [
+    0,
+    38
+   ],
+   "quote": "Electrochemical impedance spectroscopy (EIS) was performed between 1 MHz and 0.1 Hz at 25 C.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P1:195593c7",
+   "entity_id": "E:ME:electrochemical-impedance-spectroscopy"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-005",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "EIS",
+   "span": [
+    40,
+    43
+   ],
+   "quote": "Electrochemical impedance spectroscopy (EIS) was performed between 1 MHz and 0.1 Hz at 25 C.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "acronym_defined",
+   "mention_id": "M:P1:7de4af2f",
+   "entity_id": "E:ME:electrochemical-impedance-spectroscopy"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-006",
+   "section": "Results",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    84,
+    96
+   ],
+   "quote": "Pellets sintered at 650 C show a lower grain-boundary resistance and a higher total conductivity than pellets held at 500 C only.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": null,
+   "unit": null,
+   "value_span": null,
+   "mention_id": "M:P1:fac0cd4b",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-006",
+   "section": "Results",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    183,
+    195
+   ],
+   "quote": "The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": "3.1",
+   "unit": "mS cm-1",
+   "value_span": [
+    199,
+    202
+   ],
+   "mention_id": "M:P1:c8bbb797",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-006",
+   "section": "Results",
+   "type": "Method",
+   "surface": "EIS",
+   "span": [
+    162,
+    165
+   ],
+   "quote": "The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "acronym_defined",
+   "mention_id": "M:P1:2946ba2a",
+   "entity_id": "E:ME:electrochemical-impedance-spectroscopy"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-007",
+   "section": "Results",
+   "type": "Method",
+   "surface": "two-step sintering protocol",
+   "span": [
+    34,
+    61
+   ],
+   "quote": "Across the 120-pellet cohort, the two-step sintering protocol outperformed the conventional sintering protocol by 28 percent in total conductivity at 25 C, and the improvement persisted after 14 days of storage.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P1:c06d99ac",
+   "entity_id": "E:ME:two-step-sintering-protocol"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-007",
+   "section": "Results",
+   "type": "Method",
+   "surface": "outperformed the conventional sintering protocol",
+   "span": [
+    62,
+    110
+   ],
+   "quote": "Across the 120-pellet cohort, the two-step sintering protocol outperformed the conventional sintering protocol by 28 percent in total conductivity at 25 C, and the improvement persisted after 14 days of storage.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P1:f6ea0631",
+   "entity_id": "E:ME:outperformed-the-conventional-sintering-prot"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-007",
+   "section": "Results",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    134,
+    146
+   ],
+   "quote": "Across the 120-pellet cohort, the two-step sintering protocol outperformed the conventional sintering protocol by 28 percent in total conductivity at 25 C, and the improvement persisted after 14 days of storage.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": null,
+   "unit": null,
+   "value_span": null,
+   "mention_id": "M:P1:12297eff",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-008",
+   "section": "Discussion",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    92,
+    104
+   ],
+   "quote": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": null,
+   "unit": null,
+   "value_span": null,
+   "mention_id": "M:P1:5aef704a",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-008",
+   "section": "Discussion",
+   "type": "Conclusion",
+   "surface": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+   "span": [
+    0,
+    141
+   ],
+   "quote": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "claim_sentence",
+   "attribution": "self",
+   "hedged": false,
+   "mention_id": "M:P1:26fcd823",
+   "entity_id": "E:CO:we-conclude-that-grain-boundary-engineering@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-009",
+   "section": "Discussion",
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "span": [
+    56,
+    64
+   ],
+   "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P1:97f93156",
+   "entity_id": "E:MA:li6ps5cl@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-009",
+   "section": "Discussion",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    24,
+    36
+   ],
+   "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": "4.5",
+   "unit": "mS cm-1",
+   "value_span": [
+    40,
+    43
+   ],
+   "mention_id": "M:P1:86bf1be4",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-009",
+   "section": "Discussion",
+   "type": "Conclusion",
+   "surface": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "span": [
+    0,
+    189
+   ],
+   "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "claim_sentence",
+   "attribution": "cited",
+   "hedged": false,
+   "mention_id": "M:P1:48760039",
+   "entity_id": "E:CO:zhang-et-al-reported-a-conductivity-of-4-5-m@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-009",
+   "section": "Discussion",
+   "type": "ExternalWork",
+   "surface": "Zhang et al.",
+   "span": [
+    0,
+    12
+   ],
+   "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "citation_etal",
+   "mention_id": "M:P1:c197563a",
+   "entity_id": "E:EW:zhang-et-al@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-009",
+   "section": "Discussion",
+   "type": "Researcher",
+   "surface": "Zhang",
+   "span": [
+    0,
+    5
+   ],
+   "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "author_manifest",
+   "declared_name": "L. Zhang",
+   "mention_id": "M:P1:14543703",
+   "entity_id": "E:RS:zhang@P1"
+  },
+  {
+   "paper_id": "P1",
+   "paragraph_id": "p-010",
+   "section": "Limitations",
+   "type": "Conclusion",
+   "surface": "Activation energy determination and long-term cycling were not performed, and we report no value for either.",
+   "span": [
+    119,
+    227
+   ],
+   "quote": "Activation energy determination and long-term cycling were not performed, and we report no value for either.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "claim_sentence",
+   "attribution": "self",
+   "hedged": false,
+   "mention_id": "M:P1:51da51c3",
+   "entity_id": "E:CO:activation-energy-determination-and-long-ter@P1"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-001",
+   "section": "Introduction",
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "span": [
+    100,
+    108
+   ],
+   "quote": "The literature reports conductivities for Li6PS5Cl that assume phase-pure starting powder, while commercial powder arrives with a supplier certificate and little else.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P2:6e10fb5a",
+   "entity_id": "E:MA:li6ps5cl@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-002",
+   "section": "Methods",
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "span": [
+    12,
+    20
+   ],
+   "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P2:a94c8ea8",
+   "entity_id": "E:MA:li6ps5cl@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-002",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "same two-step sintering protocol",
+   "span": [
+    77,
+    109
+   ],
+   "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P2:86be3081",
+   "entity_id": "E:ME:same-two-step-sintering-protocol"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-002",
+   "section": "Methods",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    160,
+    172
+   ],
+   "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": null,
+   "unit": null,
+   "value_span": null,
+   "mention_id": "M:P2:34f64ad9",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-002",
+   "section": "Methods",
+   "type": "ExternalWork",
+   "surface": "Zhang et al.",
+   "span": [
+    123,
+    135
+   ],
+   "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "citation_etal",
+   "mention_id": "M:P2:72a05c85",
+   "entity_id": "E:EW:zhang-et-al@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-003",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "same Rietveld model the original study",
+   "span": [
+    123,
+    161
+   ],
+   "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "verb_pattern",
+   "mention_id": "M:P2:e5f633d2",
+   "entity_id": "E:ME:same-rietveld-model-the-original-study"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-003",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "We evaluated X-ray diffraction",
+   "span": [
+    0,
+    30
+   ],
+   "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P2:8f99b1b5",
+   "entity_id": "E:ME:we-evaluated-x-ray-diffraction"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-003",
+   "section": "Methods",
+   "type": "Method",
+   "surface": "the same Rietveld model",
+   "span": [
+    119,
+    142
+   ],
+   "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P2:55ea3c36",
+   "entity_id": "E:ME:the-same-rietveld-model"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-003",
+   "section": "Methods",
+   "type": "Dataset",
+   "surface": "ICSD",
+   "span": [
+    89,
+    93
+   ],
+   "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "dataset_np",
+   "mention_id": "M:P2:908f719a",
+   "entity_id": "E:DA:icsd@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-004",
+   "section": "Results",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    29,
+    41
+   ],
+   "quote": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023).",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": "1.1",
+   "unit": "mS cm-1",
+   "value_span": [
+    45,
+    48
+   ],
+   "mention_id": "M:P2:c927065f",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-004",
+   "section": "Results",
+   "type": "ExternalWork",
+   "surface": "Zhang et al.",
+   "span": [
+    119,
+    131
+   ],
+   "quote": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023).",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "citation_etal",
+   "mention_id": "M:P2:ae5deb9f",
+   "entity_id": "E:EW:zhang-et-al@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-005",
+   "section": "Results",
+   "type": "Material",
+   "surface": "Li2S",
+   "span": [
+    28,
+    32
+   ],
+   "quote": "XRD analysis showed a minor Li2S impurity phase in every pellet from lot 21-044, whereas the original report described single-phase pellets.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P2:1a64f074",
+   "entity_id": "E:MA:li2s@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-006",
+   "section": "Results",
+   "type": "Method",
+   "surface": "Electrochemical impedance spectroscopy",
+   "span": [
+    46,
+    84
+   ],
+   "quote": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P2:fe743bc7",
+   "entity_id": "E:ME:electrochemical-impedance-spectroscopy"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-006",
+   "section": "Results",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    132,
+    144
+   ],
+   "quote": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": "0.8",
+   "unit": "mS cm-1",
+   "value_span": [
+    158,
+    161
+   ],
+   "mention_id": "M:P2:e726fae9",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-007",
+   "section": "Discussion",
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "span": [
+    49,
+    57
+   ],
+   "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P2:1dfaa2fb",
+   "entity_id": "E:MA:li6ps5cl@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-007",
+   "section": "Discussion",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    33,
+    45
+   ],
+   "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": null,
+   "unit": null,
+   "value_span": null,
+   "mention_id": "M:P2:862ddf6f",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-007",
+   "section": "Discussion",
+   "type": "Conclusion",
+   "surface": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "span": [
+    0,
+    76
+   ],
+   "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "claim_sentence",
+   "attribution": "cited",
+   "hedged": false,
+   "mention_id": "M:P2:b38c25e2",
+   "entity_id": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-007",
+   "section": "Discussion",
+   "type": "Conclusion",
+   "surface": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+   "span": [
+    86,
+    236
+   ],
+   "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "claim_sentence",
+   "attribution": "self",
+   "hedged": false,
+   "mention_id": "M:P2:ac0eae13",
+   "entity_id": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-007",
+   "section": "Discussion",
+   "type": "ExternalWork",
+   "surface": "Zhang et al.",
+   "span": [
+    0,
+    12
+   ],
+   "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "citation_etal",
+   "mention_id": "M:P2:7ddca4ef",
+   "entity_id": "E:EW:zhang-et-al@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-008",
+   "section": "Discussion",
+   "type": "Conclusion",
+   "surface": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed.",
+   "span": [
+    0,
+    92
+   ],
+   "quote": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "claim_sentence",
+   "attribution": "self",
+   "hedged": false,
+   "mention_id": "M:P2:6e08cf6d",
+   "entity_id": "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-008",
+   "section": "Discussion",
+   "type": "Conclusion",
+   "surface": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+   "span": [
+    93,
+    265
+   ],
+   "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "claim_sentence",
+   "attribution": "cited",
+   "hedged": false,
+   "mention_id": "M:P2:ed79a278",
+   "entity_id": "E:CO:our-results-are-consistent-with-the-grain-bo@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-008",
+   "section": "Discussion",
+   "type": "ExternalWork",
+   "surface": "Zhang et al.",
+   "span": [
+    155,
+    167
+   ],
+   "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "citation_etal",
+   "mention_id": "M:P2:f820aa9c",
+   "entity_id": "E:EW:zhang-et-al@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-009",
+   "section": "Discussion",
+   "type": "Method",
+   "surface": "conventional sintering protocol",
+   "span": [
+    4,
+    35
+   ],
+   "quote": "The conventional sintering protocol outperformed the two-step sintering protocol on lot 21-044 alone, which we read as a lot effect rather than a refutation of the original result.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P2:08fc0a90",
+   "entity_id": "E:ME:conventional-sintering-protocol"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-009",
+   "section": "Discussion",
+   "type": "Method",
+   "surface": "outperformed the two-step sintering protocol",
+   "span": [
+    36,
+    80
+   ],
+   "quote": "The conventional sintering protocol outperformed the two-step sintering protocol on lot 21-044 alone, which we read as a lot effect rather than a refutation of the original result.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "head_noun",
+   "mention_id": "M:P2:4af7b983",
+   "entity_id": "E:ME:outperformed-the-two-step-sintering-protocol"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-010",
+   "section": "Limitations",
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "span": [
+    37,
+    45
+   ],
+   "quote": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "formula",
+   "mention_id": "M:P2:96137aa5",
+   "entity_id": "E:MA:li6ps5cl@P2"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-010",
+   "section": "Limitations",
+   "type": "Metric",
+   "surface": "conductivity",
+   "span": [
+    21,
+    33
+   ],
+   "quote": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "metric_lexicon",
+   "value": null,
+   "unit": null,
+   "value_span": null,
+   "mention_id": "M:P2:8fa41c7b",
+   "entity_id": "E:MI:conductivity"
+  },
+  {
+   "paper_id": "P2",
+   "paragraph_id": "q-010",
+   "section": "Limitations",
+   "type": "Conclusion",
+   "surface": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+   "span": [
+    0,
+    205
+   ],
+   "quote": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+   "paragraph_kind": "p",
+   "position_kind": "jats_paragraph_id",
+   "extraction": "claim_sentence",
+   "attribution": "self",
+   "hedged": false,
+   "mention_id": "M:P2:7f0f4f40",
+   "entity_id": "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2"
+  }
+ ],
+ "relations": [
+  {
+   "edge_id": "R:pb:3dd9d180",
+   "subject": "E:MA:li6ps5cl@P1",
+   "predicate": "prepared_by",
+   "object": "E:ME:two-step-sintering-protocol",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.8,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-001",
+     "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+     "sentence": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+     "span": [
+      197,
+      205
+     ]
+    },
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-001",
+     "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+     "sentence": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+     "span": [
+      228,
+      255
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:re:420bf691",
+   "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+   "predicate": "reports",
+   "object": "E:CO:here-we-report-argyrodite-li6ps5cl-pellets-p@P1",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-001",
+     "quote": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+     "sentence": "Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP).",
+     "span": [
+      171,
+      263
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:vo:3f025039",
+   "subject": "E:ME:two-step-sintering-protocol",
+   "predicate": "variant_of",
+   "object": "E:ME:of-the-conventional-sintering-protocol",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.6,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-003",
+     "quote": "The two-step sintering protocol is a variant of the conventional sintering protocol.",
+     "sentence": "The two-step sintering protocol is a variant of the conventional sintering protocol.",
+     "span": [
+      4,
+      31
+     ]
+    },
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-003",
+     "quote": "The two-step sintering protocol is a variant of the conventional sintering protocol.",
+     "sentence": "The two-step sintering protocol is a variant of the conventional sintering protocol.",
+     "span": [
+      45,
+      83
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:us:4dceb947",
+   "subject": "E:ME:conventional-sintering-protocol",
+   "predicate": "uses",
+   "object": "E:MA:li6ps5cl@P1",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.75,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-003",
+     "quote": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+     "sentence": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+     "span": [
+      253,
+      284
+     ]
+    },
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-003",
+     "quote": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+     "sentence": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+     "span": [
+      292,
+      300
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:us:24e5cab5",
+   "subject": "E:ME:the-conventional-sintering-protocol",
+   "predicate": "uses",
+   "object": "E:MA:li6ps5cl@P1",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.75,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-003",
+     "quote": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+     "sentence": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+     "span": [
+      249,
+      284
+     ]
+    },
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-003",
+     "quote": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+     "sentence": "We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control.",
+     "span": [
+      292,
+      300
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:ev:1143b6ab",
+   "subject": "E:ME:x-ray-diffraction",
+   "predicate": "evaluated_on",
+   "object": "E:DA:icsd@P1",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.75,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-004",
+     "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "sentence": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "span": [
+      0,
+      17
+     ]
+    },
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-004",
+     "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "sentence": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "span": [
+      136,
+      140
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:ev:7ddbc7c3",
+   "subject": "E:ME:x-ray-diffraction",
+   "predicate": "evaluated_on",
+   "object": "E:TA:and-phase-identification",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.75,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-004",
+     "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "sentence": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "span": [
+      0,
+      17
+     ]
+    },
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-004",
+     "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "sentence": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "span": [
+      79,
+      103
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:ev:d90523ef",
+   "subject": "E:ME:bruker-d8-diffractometer",
+   "predicate": "evaluated_on",
+   "object": "E:DA:icsd@P1",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.75,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-004",
+     "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "sentence": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "span": [
+      53,
+      77
+     ]
+    },
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-004",
+     "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "sentence": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "span": [
+      136,
+      140
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:ev:7f5616f3",
+   "subject": "E:ME:bruker-d8-diffractometer",
+   "predicate": "evaluated_on",
+   "object": "E:TA:and-phase-identification",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.75,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-004",
+     "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "sentence": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "span": [
+      53,
+      77
+     ]
+    },
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-004",
+     "quote": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "sentence": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database.",
+     "span": [
+      79,
+      103
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:me:41884581",
+   "subject": "E:ME:electrochemical-impedance-spectroscopy",
+   "predicate": "measures",
+   "object": "E:MI:conductivity",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [
+    {
+     "type": "condition",
+     "text": "at 25 C",
+     "span": [
+      284,
+      291
+     ]
+    }
+   ],
+   "value": "3.1",
+   "unit": "mS cm-1",
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.8,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-006",
+     "quote": "The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C.",
+     "sentence": "The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C.",
+     "span": [
+      183,
+      195
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:op:c0ff0c05",
+   "subject": "E:ME:two-step-sintering-protocol",
+   "predicate": "outperforms",
+   "object": "E:ME:outperformed-the-conventional-sintering-prot",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [
+    {
+     "type": "condition",
+     "text": "at 25 C",
+     "span": [
+      147,
+      154
+     ]
+    },
+    {
+     "type": "duration",
+     "text": "14 days of storage",
+     "span": [
+      192,
+      210
+     ]
+    }
+   ],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.7,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-007",
+     "quote": "Across the 120-pellet cohort, the two-step sintering protocol outperformed the conventional sintering protocol by 28 percent in total conductivity at 25 C, and the improvement persisted after 14 days of storage.",
+     "sentence": "Across the 120-pellet cohort, the two-step sintering protocol outperformed the conventional sintering protocol by 28 percent in total conductivity at 25 C, and the improvement persisted after 14 days of storage.",
+     "span": [
+      34,
+      61
+     ]
+    },
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-007",
+     "quote": "Across the 120-pellet cohort, the two-step sintering protocol outperformed the conventional sintering protocol by 28 percent in total conductivity at 25 C, and the improvement persisted after 14 days of storage.",
+     "sentence": "Across the 120-pellet cohort, the two-step sintering protocol outperformed the conventional sintering protocol by 28 percent in total conductivity at 25 C, and the improvement persisted after 14 days of storage.",
+     "span": [
+      62,
+      110
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:re:15d983dc",
+   "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+   "predicate": "reports",
+   "object": "E:CO:we-conclude-that-grain-boundary-engineering@P1",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-008",
+     "quote": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+     "sentence": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature.",
+     "span": [
+      0,
+      141
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:re:67dfef1c",
+   "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+   "predicate": "reports",
+   "object": "E:CO:zhang-et-al-reported-a-conductivity-of-4-5-m@P1",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [
+    {
+     "type": "condition",
+     "text": "at 700 C",
+     "span": [
+      134,
+      142
+     ]
+    }
+   ],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-009",
+     "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+     "sentence": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+     "span": [
+      0,
+      189
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:ci:19fe0bb2",
+   "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+   "predicate": "cites",
+   "object": "E:EW:zhang-et-al@P1",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-009",
+     "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+     "sentence": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+     "span": [
+      0,
+      12
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:re:259aad90",
+   "subject": "E:PA:two-step-sintering-of-argyrodite-li6ps5cl-pe",
+   "predicate": "reports",
+   "object": "E:CO:activation-energy-determination-and-long-ter@P1",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P1",
+     "paragraph_id": "p-010",
+     "quote": "Activation energy determination and long-term cycling were not performed, and we report no value for either.",
+     "sentence": "Activation energy determination and long-term cycling were not performed, and we report no value for either.",
+     "span": [
+      119,
+      227
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:di:d4c309c1",
+   "subject": "E:DA:icsd@P1",
+   "predicate": "distinct_from",
+   "object": "E:DA:icsd@P2",
+   "direction": "undirected",
+   "evidence_type": "policy",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "negative",
+   "confidence": 0.9,
+   "evidence": [],
+   "undetermined": false,
+   "note": "Dataset is instance-level; the same term in another paper is kept separate"
+  },
+  {
+   "edge_id": "R:di:77881cd0",
+   "subject": "E:EW:zhang-et-al@P1",
+   "predicate": "distinct_from",
+   "object": "E:EW:zhang-et-al@P2",
+   "direction": "undirected",
+   "evidence_type": "policy",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "negative",
+   "confidence": 0.9,
+   "evidence": [],
+   "undetermined": false,
+   "note": "ExternalWork is instance-level; the same term in another paper is kept separate"
+  },
+  {
+   "edge_id": "R:di:3b3efde4",
+   "subject": "E:MA:li6ps5cl@P1",
+   "predicate": "distinct_from",
+   "object": "E:MA:li6ps5cl@P2",
+   "direction": "undirected",
+   "evidence_type": "policy",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "negative",
+   "confidence": 0.9,
+   "evidence": [],
+   "undetermined": false,
+   "note": "Material is instance-level; the same term in another paper is kept separate"
+  },
+  {
+   "edge_id": "R:di:a221891e",
+   "subject": "E:MA:li2s@P1",
+   "predicate": "distinct_from",
+   "object": "E:MA:li2s@P2",
+   "direction": "undirected",
+   "evidence_type": "policy",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "negative",
+   "confidence": 0.9,
+   "evidence": [],
+   "undetermined": false,
+   "note": "Material is instance-level; the same term in another paper is kept separate"
+  },
+  {
+   "edge_id": "R:pb:087aa858",
+   "subject": "E:MA:li6ps5cl@P2",
+   "predicate": "prepared_by",
+   "object": "E:ME:same-two-step-sintering-protocol",
+   "direction": "subject->object",
+   "evidence_type": "cited",
+   "asserted_by_this_paper": false,
+   "attribution": "Zhang et al.",
+   "conditions": [
+    {
+     "type": "condition",
+     "text": "at 25 C",
+     "span": [
+      180,
+      187
+     ]
+    },
+    {
+     "type": "batch",
+     "text": "lot 21-044",
+     "span": [
+      55,
+      65
+     ]
+    }
+   ],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.8,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-002",
+     "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+     "sentence": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+     "span": [
+      12,
+      20
+     ]
+    },
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-002",
+     "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+     "sentence": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+     "span": [
+      77,
+      109
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:ci:66574e37",
+   "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "predicate": "cites",
+   "object": "E:EW:zhang-et-al@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-002",
+     "quote": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+     "sentence": "We prepared Li6PS5Cl pellets from a commercial powder (lot 21-044) using the same two-step sintering protocol described by Zhang et al., and measured the ionic conductivity by EIS at 25 C.",
+     "span": [
+      123,
+      135
+     ]
+    },
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-004",
+     "quote": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023).",
+     "sentence": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023).",
+     "span": [
+      119,
+      131
+     ]
+    },
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-007",
+     "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+     "sentence": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+     "span": [
+      0,
+      12
+     ]
+    },
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-008",
+     "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+     "sentence": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+     "span": [
+      155,
+      167
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:ev:d185648b",
+   "subject": "E:ME:same-rietveld-model-the-original-study",
+   "predicate": "evaluated_on",
+   "object": "E:DA:icsd@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.75,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-003",
+     "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "sentence": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "span": [
+      123,
+      161
+     ]
+    },
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-003",
+     "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "sentence": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "span": [
+      89,
+      93
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:ev:494833f4",
+   "subject": "E:ME:we-evaluated-x-ray-diffraction",
+   "predicate": "evaluated_on",
+   "object": "E:DA:icsd@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.75,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-003",
+     "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "sentence": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "span": [
+      0,
+      30
+     ]
+    },
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-003",
+     "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "sentence": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "span": [
+      89,
+      93
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:ev:b3df5a79",
+   "subject": "E:ME:the-same-rietveld-model",
+   "predicate": "evaluated_on",
+   "object": "E:DA:icsd@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.75,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-003",
+     "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "sentence": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "span": [
+      119,
+      142
+     ]
+    },
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-003",
+     "quote": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "sentence": "We evaluated X-ray diffraction for phase identification using reference entries from the ICSD database, and we applied the same Rietveld model the original study used.",
+     "span": [
+      89,
+      93
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:me:343b5e4d",
+   "subject": "E:ME:electrochemical-impedance-spectroscopy",
+   "predicate": "measures",
+   "object": "E:MI:conductivity",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [
+    {
+     "type": "duration",
+     "text": "30 days of storage",
+     "span": [
+      104,
+      122
+     ]
+    }
+   ],
+   "value": "0.8",
+   "unit": "mS cm-1",
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.8,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-006",
+     "quote": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1.",
+     "sentence": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1.",
+     "span": [
+      132,
+      144
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:re:d601c606",
+   "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "predicate": "reports",
+   "object": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-007",
+     "quote": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+     "sentence": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport.",
+     "span": [
+      0,
+      76
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:cx:d7eac37f",
+   "subject": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "predicate": "contradicts",
+   "object": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "negative",
+   "confidence": 0.55,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-007",
+     "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+     "sentence": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+     "span": [
+      86,
+      236
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:re:a17c9aa2",
+   "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "predicate": "reports",
+   "object": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-007",
+     "quote": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+     "sentence": "However, our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation.",
+     "span": [
+      86,
+      236
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:re:5ee5eae1",
+   "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "predicate": "reports",
+   "object": "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-008",
+     "quote": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed.",
+     "sentence": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed.",
+     "span": [
+      0,
+      92
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:su:7d913160",
+   "subject": "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+   "predicate": "supports",
+   "object": "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.55,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-008",
+     "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+     "sentence": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+     "span": [
+      93,
+      265
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:re:2923df0a",
+   "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "predicate": "reports",
+   "object": "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-008",
+     "quote": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+     "sentence": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit.",
+     "span": [
+      93,
+      265
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:op:bc0076d0",
+   "subject": "E:ME:conventional-sintering-protocol",
+   "predicate": "outperforms",
+   "object": "E:ME:outperformed-the-two-step-sintering-protocol",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [
+    {
+     "type": "batch",
+     "text": "lot 21-044",
+     "span": [
+      84,
+      94
+     ]
+    },
+    {
+     "type": "batch",
+     "text": "lot effect",
+     "span": [
+      121,
+      131
+     ]
+    }
+   ],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.7,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-009",
+     "quote": "The conventional sintering protocol outperformed the two-step sintering protocol on lot 21-044 alone, which we read as a lot effect rather than a refutation of the original result.",
+     "sentence": "The conventional sintering protocol outperformed the two-step sintering protocol on lot 21-044 alone, which we read as a lot effect rather than a refutation of the original result.",
+     "span": [
+      4,
+      35
+     ]
+    },
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-009",
+     "quote": "The conventional sintering protocol outperformed the two-step sintering protocol on lot 21-044 alone, which we read as a lot effect rather than a refutation of the original result.",
+     "sentence": "The conventional sintering protocol outperformed the two-step sintering protocol on lot 21-044 alone, which we read as a lot effect rather than a refutation of the original result.",
+     "span": [
+      36,
+      80
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  },
+  {
+   "edge_id": "R:re:37585360",
+   "subject": "E:PA:interfacial-resistance-limits-ionic-transpor",
+   "predicate": "reports",
+   "object": "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+   "direction": "subject->object",
+   "evidence_type": "direct",
+   "asserted_by_this_paper": true,
+   "attribution": null,
+   "conditions": [],
+   "value": null,
+   "unit": null,
+   "margin": null,
+   "polarity": "positive",
+   "confidence": 0.9,
+   "evidence": [
+    {
+     "paper_id": "P2",
+     "paragraph_id": "q-010",
+     "quote": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+     "sentence": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification.",
+     "span": [
+      0,
+      205
+     ]
+    }
+   ],
+   "undetermined": false,
+   "note": null
+  }
+ ],
+ "observations": [
+  {
+   "observation_id": "O:078e5cd3",
+   "paper_id": "P1",
+   "paragraph_id": "p-001",
+   "metric_entity": "E:MI:conductivity",
+   "metric_surface": "conductivity",
+   "value": "3.2",
+   "value_num": 3.2,
+   "unit": "mS cm-1",
+   "method_entity": null,
+   "conditions": [
+    {
+     "type": "condition",
+     "text": "at 25 C",
+     "span": [
+      321,
+      328
+     ]
+    }
+   ],
+   "evidence_type": "direct",
+   "attribution": "self",
+   "quote": "The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent."
+  },
+  {
+   "observation_id": "O:b4d14141",
+   "paper_id": "P1",
+   "paragraph_id": "p-001",
+   "metric_entity": "E:MI:purity",
+   "metric_surface": "purity",
+   "value": "98",
+   "value_num": 98.0,
+   "unit": "percent",
+   "method_entity": null,
+   "conditions": [
+    {
+     "type": "condition",
+     "text": "at 25 C",
+     "span": [
+      321,
+      328
+     ]
+    }
+   ],
+   "evidence_type": "direct",
+   "attribution": "self",
+   "quote": "The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent."
+  },
+  {
+   "observation_id": "O:d3c7790d",
+   "paper_id": "P1",
+   "paragraph_id": "p-006",
+   "metric_entity": "E:MI:conductivity",
+   "metric_surface": "conductivity",
+   "value": "3.1",
+   "value_num": 3.1,
+   "unit": "mS cm-1",
+   "method_entity": "E:ME:electrochemical-impedance-spectroscopy",
+   "conditions": [
+    {
+     "type": "condition",
+     "text": "at 25 C",
+     "span": [
+      284,
+      291
+     ]
+    }
+   ],
+   "evidence_type": "direct",
+   "attribution": "self",
+   "quote": "The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C."
+  },
+  {
+   "observation_id": "O:691d26f7",
+   "paper_id": "P1",
+   "paragraph_id": "p-009",
+   "metric_entity": "E:MI:conductivity",
+   "metric_surface": "conductivity",
+   "value": "4.5",
+   "value_num": 4.5,
+   "unit": "mS cm-1",
+   "method_entity": null,
+   "conditions": [
+    {
+     "type": "condition",
+     "text": "at 700 C",
+     "span": [
+      134,
+      142
+     ]
+    }
+   ],
+   "evidence_type": "cited",
+   "attribution": "cited",
+   "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce."
+  },
+  {
+   "observation_id": "O:324edd4c",
+   "paper_id": "P2",
+   "paragraph_id": "q-004",
+   "metric_entity": "E:MI:conductivity",
+   "metric_surface": "conductivity",
+   "value": "1.1",
+   "value_num": 1.1,
+   "unit": "mS cm-1",
+   "method_entity": null,
+   "conditions": [
+    {
+     "type": "condition",
+     "text": "at 25 C",
+     "span": [
+      57,
+      64
+     ]
+    }
+   ],
+   "evidence_type": "cited",
+   "attribution": "cited",
+   "quote": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023)."
+  },
+  {
+   "observation_id": "O:31945efc",
+   "paper_id": "P2",
+   "paragraph_id": "q-006",
+   "metric_entity": "E:MI:conductivity",
+   "metric_surface": "conductivity",
+   "value": "0.8",
+   "value_num": 0.8,
+   "unit": "mS cm-1",
+   "method_entity": "E:ME:electrochemical-impedance-spectroscopy",
+   "conditions": [
+    {
+     "type": "duration",
+     "text": "30 days of storage",
+     "span": [
+      104,
+      122
+     ]
+    }
+   ],
+   "evidence_type": "direct",
+   "attribution": "self",
+   "quote": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1."
+  }
+ ],
+ "alias": {
+  "merges": [
+   {
+    "entity_id": "E:ME:two-step-sintering-protocol",
+    "type": "Method",
+    "canonical": "two-step sintering protocol",
+    "surfaces": [
+     "two-step sintering protocol",
+     "TSSP"
+    ],
+    "papers": [
+     "P1"
+    ],
+    "kind": "acronym_expansion",
+    "merge_scope": "paper_scope",
+    "instance_identity": "single_paper",
+    "reason": "same normalized surface inside one paper"
+   },
+   {
+    "entity_id": "E:ME:x-ray-diffraction",
+    "type": "Method",
+    "canonical": "X-ray diffraction",
+    "surfaces": [
+     "X-ray diffraction",
+     "XRD"
+    ],
+    "papers": [
+     "P1"
+    ],
+    "kind": "acronym_expansion",
+    "merge_scope": "paper_scope",
+    "instance_identity": "single_paper",
+    "reason": "same normalized surface inside one paper"
+   },
+   {
+    "entity_id": "E:ME:electrochemical-impedance-spectroscopy",
+    "type": "Method",
+    "canonical": "Electrochemical impedance spectroscopy",
+    "surfaces": [
+     "Electrochemical impedance spectroscopy",
+     "EIS"
+    ],
+    "papers": [
+     "P1"
+    ],
+    "kind": "acronym_expansion",
+    "merge_scope": "paper_scope",
+    "instance_identity": "single_paper",
+    "reason": "same normalized surface inside one paper"
+   },
+   {
+    "entity_id": "E:ME:electrochemical-impedance-spectroscopy",
+    "type": "Method",
+    "canonical": "Electrochemical impedance spectroscopy",
+    "surfaces": [
+     "Electrochemical impedance spectroscopy",
+     "EIS"
+    ],
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "kind": "cross_paper_name_match",
+    "merge_scope": "definition_only",
+    "instance_identity": "not_verified",
+    "reason": "same generic method term; the trained model, sample and experimental condition are not verified identical"
+   },
+   {
+    "entity_id": "E:ME:conventional-sintering-protocol",
+    "type": "Method",
+    "canonical": "conventional sintering protocol",
+    "surfaces": [
+     "conventional sintering protocol"
+    ],
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "kind": "cross_paper_name_match",
+    "merge_scope": "definition_only",
+    "instance_identity": "not_verified",
+    "reason": "same generic method term; the trained model, sample and experimental condition are not verified identical"
+   },
+   {
+    "entity_id": "E:MI:conductivity",
+    "type": "Metric",
+    "canonical": "conductivity",
+    "surfaces": [
+     "conductivity"
+    ],
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "kind": "cross_paper_name_match",
+    "merge_scope": "definition_only",
+    "instance_identity": "not_verified",
+    "reason": "same metric definition; operationalisation, split and reporting threshold are not verified identical"
+   }
+  ],
+  "non_merges": [
+   {
+    "type": "Dataset",
+    "surface": "ICSD",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "decision": "kept_separate",
+    "reason": "Dataset is instance-level; the same term in another paper is kept separate",
+    "entity_ids": [
+     "E:DA:icsd@P1",
+     "E:DA:icsd@P2"
+    ]
+   },
+   {
+    "type": "ExternalWork",
+    "surface": "Zhang et al.",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "decision": "kept_separate",
+    "reason": "ExternalWork is instance-level; the same term in another paper is kept separate",
+    "entity_ids": [
+     "E:EW:zhang-et-al@P1",
+     "E:EW:zhang-et-al@P2"
+    ]
+   },
+   {
+    "type": "Material",
+    "surface": "Li6PS5Cl",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "decision": "kept_separate",
+    "reason": "Material is instance-level; the same term in another paper is kept separate",
+    "entity_ids": [
+     "E:MA:li6ps5cl@P1",
+     "E:MA:li6ps5cl@P2"
+    ]
+   },
+   {
+    "type": "Material",
+    "surface": "Li2S",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "decision": "kept_separate",
+    "reason": "Material is instance-level; the same term in another paper is kept separate",
+    "entity_ids": [
+     "E:MA:li2s@P1",
+     "E:MA:li2s@P2"
+    ]
+   }
+  ],
+  "candidates": []
+ },
+ "conflicts": [
+  {
+   "conflict_id": "C:7eefd6da",
+   "kind": "same_name_different_instance",
+   "surface": "ICSD",
+   "type": "Dataset",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "entity_ids": [
+    "E:DA:icsd@P1",
+    "E:DA:icsd@P2"
+   ],
+   "resolution": "kept_separate",
+   "note": "Dataset is instance-level; the same term in another paper is kept separate"
+  },
+  {
+   "conflict_id": "C:fcb245a8",
+   "kind": "same_name_different_instance",
+   "surface": "Zhang et al.",
+   "type": "ExternalWork",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "entity_ids": [
+    "E:EW:zhang-et-al@P1",
+    "E:EW:zhang-et-al@P2"
+   ],
+   "resolution": "kept_separate",
+   "note": "ExternalWork is instance-level; the same term in another paper is kept separate"
+  },
+  {
+   "conflict_id": "C:4b25c62a",
+   "kind": "same_name_different_instance",
+   "surface": "Li6PS5Cl",
+   "type": "Material",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "entity_ids": [
+    "E:MA:li6ps5cl@P1",
+    "E:MA:li6ps5cl@P2"
+   ],
+   "resolution": "kept_separate",
+   "note": "Material is instance-level; the same term in another paper is kept separate"
+  },
+  {
+   "conflict_id": "C:ecbdb2de",
+   "kind": "same_name_different_instance",
+   "surface": "Li2S",
+   "type": "Material",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "entity_ids": [
+    "E:MA:li2s@P1",
+    "E:MA:li2s@P2"
+   ],
+   "resolution": "kept_separate",
+   "note": "Material is instance-level; the same term in another paper is kept separate"
+  },
+  {
+   "conflict_id": "C:5256cfd0",
+   "kind": "contradicting_claims",
+   "edge_id": "R:cx:d7eac37f",
+   "papers": [
+    "P2"
+   ],
+   "resolution": "unresolved",
+   "note": "kept as two claims with opposite polarity; not merged into one conclusion"
+  },
+  {
+   "conflict_id": "C:e2865946",
+   "kind": "value_disagreement",
+   "predicate": "measures",
+   "subject": "E:ME:electrochemical-impedance-spectroscopy",
+   "object": "E:MI:conductivity",
+   "values": [
+    {
+     "edge_id": "R:me:41884581",
+     "value": "3.1",
+     "unit": "mS cm-1",
+     "papers": [
+      "P1"
+     ]
+    },
+    {
+     "edge_id": "R:me:343b5e4d",
+     "value": "0.8",
+     "unit": "mS cm-1",
+     "papers": [
+      "P2"
+     ]
+    }
+   ],
+   "resolution": "unresolved",
+   "note": "same relation asserted with different values; kept separately, not averaged"
+  }
+ ],
+ "divergences": [
+  {
+   "metric_entity": "E:MI:conductivity",
+   "metric": "conductivity",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "values": [
+    {
+     "paper": "P1",
+     "value": "3.2",
+     "unit": "mS cm-1",
+     "paragraph_id": "p-001",
+     "conditions": [
+      "at 25 C"
+     ]
+    },
+    {
+     "paper": "P1",
+     "value": "3.1",
+     "unit": "mS cm-1",
+     "paragraph_id": "p-006",
+     "conditions": [
+      "at 25 C"
+     ]
+    },
+    {
+     "paper": "P1",
+     "value": "4.5",
+     "unit": "mS cm-1",
+     "paragraph_id": "p-009",
+     "conditions": [
+      "at 700 C"
+     ]
+    },
+    {
+     "paper": "P2",
+     "value": "1.1",
+     "unit": "mS cm-1",
+     "paragraph_id": "q-004",
+     "conditions": [
+      "at 25 C"
+     ]
+    },
+    {
+     "paper": "P2",
+     "value": "0.8",
+     "unit": "mS cm-1",
+     "paragraph_id": "q-006",
+     "conditions": [
+      "30 days of storage"
+     ]
+    }
+   ],
+   "note": "values differ across papers/conditions; kept separate, no averaging"
+  }
+ ],
+ "undetermined": [
+  {
+   "kind": "contrast_cue_without_explicit_target",
+   "paper_id": "P1",
+   "paragraph_id": "p-009",
+   "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce.",
+   "reason": "contrast cue present but no earlier claim in this paragraph to attach it to; not turned into a contradiction edge"
+  }
+ ],
+ "warnings": [],
+ "duplicates": [
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-001",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-001"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-002",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-002"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-003",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-003"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-004",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-004"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-005",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-005"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-006",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-006"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-007",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-007"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-008",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-008"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-009",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-009"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-010",
+   "duplicate_of": {
+    "paper_id": "P1",
+    "paragraph_id": "p-010"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-001",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-001"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-002",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-002"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-003",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-003"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-004",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-004"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-005",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-005"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-006",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-006"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-007",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-007"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-008",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-008"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-009",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-009"
+   },
+   "reason": "identical paragraph text already loaded"
+  },
+  {
+   "paper_id": "P3",
+   "paragraph_id": "m-010",
+   "duplicate_of": {
+    "paper_id": "P2",
+    "paragraph_id": "q-010"
+   },
+   "reason": "identical paragraph text already loaded"
+  }
+ ],
+ "folded_files": [
+  {
+   "file": [
+    "material.json"
+   ],
+   "into": "P1",
+   "reason": "contained no unique paragraph (full duplicate of another file)"
+  }
+ ],
+ "stats": {
+  "n_papers": 2,
+  "n_paragraphs": 20,
+  "n_entities": 37,
+  "n_entity_mentions": 64,
+  "n_relations": 33,
+  "n_observations": 6,
+  "n_merges": 6,
+  "n_non_merges": 4,
+  "n_conflicts": 5,
+  "n_undetermined": 1,
+  "entities_by_type": {
+   "Researcher": 1,
+   "Material": 4,
+   "Method": 13,
+   "Task": 2,
+   "Metric": 2,
+   "Dataset": 2,
+   "Conclusion": 9,
+   "ExternalWork": 2,
+   "Paper": 2
+  },
+  "relations_by_type": {
+   "uses": 2,
+   "prepared_by": 2,
+   "evaluated_on": 7,
+   "measures": 2,
+   "outperforms": 2,
+   "supports": 1,
+   "contradicts": 1,
+   "part_of": 0,
+   "variant_of": 1,
+   "cites": 2,
+   "reports": 9,
+   "same_as_candidate": 0,
+   "distinct_from": 4
+  }
+ },
+ "update_log": {
+  "updated_at": "2026-12-02T14:14:31+00:00",
+  "base_graph": "graph_base.json",
+  "added_files": [
+   "secondary-material.json"
+  ],
+  "paper_remap": {
+   "P1": "P2"
+  },
+  "id_stability": {
+   "preserved": 22,
+   "before": 22,
+   "after": 37,
+   "removed": [],
+   "new": [
+    "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+    "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+    "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+    "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+    "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+    "E:DA:icsd@P2",
+    "E:EW:zhang-et-al@P2",
+    "E:MA:li2s@P2",
+    "E:MA:li6ps5cl@P2",
+    "E:ME:outperformed-the-two-step-sintering-protocol",
+    "E:ME:same-rietveld-model-the-original-study",
+    "E:ME:same-two-step-sintering-protocol",
+    "E:ME:the-same-rietveld-model",
+    "E:ME:we-evaluated-x-ray-diffraction",
+    "E:PA:interfacial-resistance-limits-ionic-transpor"
+   ],
+   "preserved_ratio": 1.0
+  },
+  "counts_before": {
+   "entities": 22,
+   "relations": 15
+  },
+  "counts_after": {
+   "entities": 37,
+   "relations": 33
+  },
+  "new_entities": [
+   {
+    "id": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+    "type": "Conclusion",
+    "canonical": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport."
+   },
+   {
+    "id": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+    "type": "Conclusion",
+    "canonical": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation."
+   },
+   {
+    "id": "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+    "type": "Conclusion",
+    "canonical": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed."
+   },
+   {
+    "id": "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+    "type": "Conclusion",
+    "canonical": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit."
+   },
+   {
+    "id": "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+    "type": "Conclusion",
+    "canonical": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification."
+   },
+   {
+    "id": "E:DA:icsd@P2",
+    "type": "Dataset",
+    "canonical": "ICSD"
+   },
+   {
+    "id": "E:EW:zhang-et-al@P2",
+    "type": "ExternalWork",
+    "canonical": "Zhang et al."
+   },
+   {
+    "id": "E:MA:li6ps5cl@P2",
+    "type": "Material",
+    "canonical": "Li6PS5Cl"
+   },
+   {
+    "id": "E:MA:li2s@P2",
+    "type": "Material",
+    "canonical": "Li2S"
+   },
+   {
+    "id": "E:ME:same-two-step-sintering-protocol",
+    "type": "Method",
+    "canonical": "same two-step sintering protocol"
+   },
+   {
+    "id": "E:ME:same-rietveld-model-the-original-study",
+    "type": "Method",
+    "canonical": "same Rietveld model the original study"
+   },
+   {
+    "id": "E:ME:we-evaluated-x-ray-diffraction",
+    "type": "Method",
+    "canonical": "We evaluated X-ray diffraction"
+   },
+   {
+    "id": "E:ME:the-same-rietveld-model",
+    "type": "Method",
+    "canonical": "the same Rietveld model"
+   },
+   {
+    "id": "E:ME:outperformed-the-two-step-sintering-protocol",
+    "type": "Method",
+    "canonical": "outperformed the two-step sintering protocol"
+   }
+  ],
+  "merged_into_existing": [
+   {
+    "new_entity": "E:ME:electrochemical-impedance-spectroscopy",
+    "into": "E:ME:electrochemical-impedance-spectroscopy",
+    "type": "Method",
+    "canonical": "Electrochemical impedance spectroscopy",
+    "papers": [
+     "P2"
+    ],
+    "merge_scope": "definition_only",
+    "reason": "same generic method term; the trained model, sample and experimental condition are not verified identical"
+   },
+   {
+    "new_entity": "E:ME:conventional-sintering-protocol",
+    "into": "E:ME:conventional-sintering-protocol",
+    "type": "Method",
+    "canonical": "conventional sintering protocol",
+    "papers": [
+     "P2"
+    ],
+    "merge_scope": "definition_only",
+    "reason": "same generic method term; the trained model, sample and experimental condition are not verified identical"
+   },
+   {
+    "new_entity": "E:MI:conductivity",
+    "into": "E:MI:conductivity",
+    "type": "Metric",
+    "canonical": "conductivity",
+    "papers": [
+     "P2"
+    ],
+    "merge_scope": "definition_only",
+    "reason": "same metric definition; operationalisation, split and reporting threshold are not verified identical"
+   }
+  ],
+  "non_merges": [
+   {
+    "type": "Dataset",
+    "surface": "ICSD",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "decision": "kept_separate",
+    "reason": "Dataset is instance-level; the same term in another paper is kept separate",
+    "entity_ids": [
+     "E:DA:icsd@P1",
+     "E:DA:icsd@P2"
+    ]
+   },
+   {
+    "type": "ExternalWork",
+    "surface": "Zhang et al.",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "decision": "kept_separate",
+    "reason": "ExternalWork is instance-level; the same term in another paper is kept separate",
+    "entity_ids": [
+     "E:EW:zhang-et-al@P1",
+     "E:EW:zhang-et-al@P2"
+    ]
+   },
+   {
+    "type": "Material",
+    "surface": "Li6PS5Cl",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "decision": "kept_separate",
+    "reason": "Material is instance-level; the same term in another paper is kept separate",
+    "entity_ids": [
+     "E:MA:li6ps5cl@P1",
+     "E:MA:li6ps5cl@P2"
+    ]
+   },
+   {
+    "type": "Material",
+    "surface": "Li2S",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "decision": "kept_separate",
+    "reason": "Material is instance-level; the same term in another paper is kept separate",
+    "entity_ids": [
+     "E:MA:li2s@P1",
+     "E:MA:li2s@P2"
+    ]
+   }
+  ],
+  "new_relations": 14,
+  "new_mentions": 27,
+  "value_conflicts": [
+   {
+    "conflict_id": "C:e2865946",
+    "kind": "value_disagreement",
+    "predicate": "measures",
+    "subject": "E:ME:electrochemical-impedance-spectroscopy",
+    "object": "E:MI:conductivity",
+    "values": [
+     {
+      "edge_id": "R:me:41884581",
+      "value": "3.1",
+      "unit": "mS cm-1",
+      "papers": [
+       "P1"
+      ]
+     },
+     {
+      "edge_id": "R:me:343b5e4d",
+      "value": "0.8",
+      "unit": "mS cm-1",
+      "papers": [
+       "P2"
+      ]
+     }
+    ],
+    "resolution": "unresolved",
+    "note": "same relation asserted with different values; kept separately, not averaged"
+   }
+  ]
+ }
+}

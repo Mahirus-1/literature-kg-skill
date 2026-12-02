@@ -25,7 +25,7 @@
 | `primary-material.json` | 论文 1（根 DOI/标题/作者只属于它） |
 | `secondary-material.json` | 论文 2 |
 | `material.json` | 两篇段落的汇总索引（重复视图，应被折叠而非产生第三篇论文） |
-| `expected-example/` | **示意输出**，由本包在同一语料上实际运行产生，不是正式案例答案 |
+| `demo-run/` | **示意输出**，由本包在同一语料上实际运行产生，不是正式案例答案 |
 
 ## 运行
 
@@ -33,4 +33,4 @@
 python3 ../../scripts/run_case.py --input . --out /tmp/demo_out
 ```
 
-`expected-example/` 与本次运行结果的差异应当只有 `generated_at` 等时间戳字段。
+`demo-run/` 与本次运行结果的差异应当只有 `generated_at` 等时间戳字段。

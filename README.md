@@ -34,7 +34,7 @@ python3 tests/smoke_test.py
 
 示例语料（`examples/minicorpus/`）是**合成文本**，不是真实论文，DOI 使用保留前缀
 `10.5555` 且不指向任何真实资源；它的作用是覆盖四个硬情形：同名不同样品、跨篇缩写、
-转述引用、相互矛盾的解读。`examples/minicorpus/expected-example/` 是它的**示意输出**，
+转述引用、相互矛盾的解读。`examples/minicorpus/demo-run/` 是它的**示意输出**，
 仅用于说明接口与产物形态，不是任何正式案例的答案。
 
 ## 为什么全用确定性规则
@@ -110,7 +110,7 @@ tests/smoke_test.py      11 项自检 + A/B 指标对比
 
 **6. 增量更新可证。**
 `run_case.py` 先用第一篇建图并校验，再把第二篇增量并入；`update_log.id_stability`
-给出 `preserved_ratio`（示例为 1.0，即 13 个旧节点一个没变）与 `removed`（必须为空）。
+给出 `preserved_ratio`（示例为 1.0，即 22 个旧节点一个没变）与 `removed`（必须为空）。
 
 ## 异常处理一览
 
@@ -126,7 +126,8 @@ tests/smoke_test.py      11 项自检 + A/B 指标对比
 
 `reference/ab-protocol.md` 固定了基础 Agent 与技能 Agent 的对照条件（同一输入、同一预算、
 三次取中位数），并给出可自动计算的指标：引文有效率、节点/关系可追溯率、查询可答率、
-重复运行一致率。`tests/smoke_test.py --compare A B` 就是它的实现。
+重复运行一致率。`tests/smoke_test.py --compare A B` 就是它的实现，
+`tests/naive_baseline.py` 是不加载技能的那一侧，`reference/ab-result.md` 记了一次实际跑出来的数字。
 
 报告里不写"效果显著"，只写数字：
 

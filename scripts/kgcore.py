@@ -664,7 +664,7 @@ _METRIC_RE = re.compile(
 _NUM = r"([<>]?\s*\d+(?:[.,]\d+)?(?:\s*[eE][-+]?\d+)?)"
 _UNIT = (r"(%|percent|percentage points?|points?|mS\s?cm-?1|S\s?cm-?1|mS/cm|S/cm|eV|meV|"
          r"keV|MPa|GPa|kPa|nm|um|\u00b5m|mm|mV|kV|V|mA|A|kHz|MHz|Hz|ppm|wt%|at%|mol%|"
-         r"kDa|Da|mg|g/kg|mg/L|\u00b5g|ug|ng|mL|\u00b5L|uL|mM|\u00b5M|uM|nM|K|\u00b0C|"
+         r"kDa\b|\bDa\b|mg|g/kg|mg/L|\u00b5g|ug|ng|mL|\u00b5L|uL|mM|\u00b5M|uM|nM|K|\u00b0C|"
          r"ohm\s?cm2?|\u03a9\s?cm2?|ohm|\u03a9)")
 
 GENERIC_HEADS = set("""method methods approach approaches framework frameworks model models
@@ -872,7 +872,7 @@ def _extract_from_paragraph(bundle, paper, para, gaz, sink):
             sink.add(pid, para, "Method", np_, None, None, near=m.start(), extraction="verb_pattern")
 
     # --- NP + head noun -> Method
-    pat_head = re.compile(r"\b((?:[A-Z][\w\-\.\+]*|[a-z][\w\-]*)(?:\s+[\w\-\.\+]{2,}){0,3})\s+(" + _HEAD + r")\b")
+    pat_head = re.compile(r"\b((?:[A-Z][\w\-\.\+]*|[a-z][\w\-]*)(?:\s+[\w\-]{2,}){0,3})\s+(" + _HEAD + r")\b")
     for m in pat_head.finditer(text):
         np_ = _trim_np(m.group(1))
         if np_:
@@ -897,9 +897,16 @@ def _extract_from_paragraph(bundle, paper, para, gaz, sink):
                           r"estimation|generation|retrieval|ranking|translation|summarization|"
                           r"recognition|diagnosis|screening|profiling|identification|annotation))\b")
     for m in pat_task.finditer(text):
-        sink.add(pid, para, "Task", m.group(1), None, None, near=m.start(1), extraction="task_np")
+        # the pattern is deliberately loose (lowercase words plus a task head noun),
+        # which lets it start on a conjunction or a relative pronoun: "which makes
+        # phase identification". Trim first, and drop it when nothing is left.
+        np_ = _trim_np(m.group(1))
+        if np_ and len(np_.split()) <= 4:
+            sink.add(pid, para, "Task", np_, None, None, near=m.start(1), extraction="task_np")
     for m in re.finditer(r"\b(?:task|problem)\s+of\s+([a-z][a-z\-]*(?:\s+[a-z][a-z\-]*){0,3})", text):
-        sink.add(pid, para, "Task", m.group(1), None, None, near=m.start(1), extraction="task_of")
+        np_ = _trim_np(m.group(1))
+        if np_ and len(np_.split()) <= 4:
+            sink.add(pid, para, "Task", np_, None, None, near=m.start(1), extraction="task_of")
 
     # --- metric + value
     for m in _METRIC_RE.finditer(text):

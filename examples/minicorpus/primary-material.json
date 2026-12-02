@@ -12,32 +12,52 @@
   {
    "paragraph_id": "p-001",
    "section": "Abstract",
-   "text": "Argyrodite solid electrolytes are promising for all-solid-state batteries, but reported ionic conductivities vary by more than an order of magnitude between laboratories. Here we report argyrodite Li6PS5Cl (LPSC) pellets prepared by a two-step sintering protocol (TSSP). The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent."
+   "text": "Argyrodite solid electrolytes are promising for all-solid-state batteries, but reported ionic conductivities vary by more than an order of magnitude between laboratories. Here we report argyrodite Li6PS5Cl pellets prepared by a two-step sintering protocol (TSSP). The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent."
   },
   {
    "paragraph_id": "p-002",
-   "section": "Results",
-   "text": "We propose that the discrepancy arises from grain-boundary resistance rather than from bulk transport, and we compare pellets sintered at 500 C and at 650 C. The 650 C pellets show a lower grain-boundary resistance and a higher total conductivity."
+   "section": "Introduction",
+   "text": "Li6PS5Cl is a member of the argyrodite family, and its room-temperature transport is sensitive to the anion disorder that the synthesis route leaves behind. Prior reports disagree on whether the bottleneck sits in the bulk or at the grain boundaries, which makes phase identification and conductivity estimation the two tasks every study has to settle first."
   },
   {
    "paragraph_id": "p-003",
    "section": "Methods",
-   "text": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer. Rietveld refinement gave a cubic argyrodite phase with lattice parameter a = 9.86 angstrom."
+   "text": "The two-step sintering protocol is a variant of the conventional sintering protocol. Green pellets were heated to 500 C and held for two hours, then raised to 650 C for a further four hours; the conventional route goes straight to 650 C. We applied the conventional sintering protocol to the Li6PS5Cl precursor as a control. We prepared all pellets from a single Li6PS5Cl precursor batch so that only the thermal schedule varied."
   },
   {
    "paragraph_id": "p-004",
    "section": "Methods",
-   "text": "Electrochemical impedance spectroscopy (EIS) was performed between 1 MHz and 0.1 Hz at 25 C. The Nyquist plots were fitted with an equivalent circuit, and the bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1."
+   "text": "X-ray diffraction (XRD) patterns were collected on a Bruker D8 diffractometer, and phase identification used reference entries from the ICSD database. Rietveld refinement gave a cubic argyrodite phase with lattice parameter a = 9.86 angstrom and no detectable Li2S reflection."
   },
   {
    "paragraph_id": "p-005",
-   "section": "Discussion",
-   "text": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature."
+   "section": "Methods",
+   "text": "Electrochemical impedance spectroscopy (EIS) was performed between 1 MHz and 0.1 Hz at 25 C. We evaluated the sintered pellets in a symmetric cell with blocking electrodes, and fitted the Nyquist plots with an equivalent circuit that separates bulk from grain-boundary contributions."
   },
   {
    "paragraph_id": "p-006",
+   "section": "Results",
+   "text": "Pellets sintered at 650 C show a lower grain-boundary resistance and a higher total conductivity than pellets held at 500 C only. The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C."
+  },
+  {
+   "paragraph_id": "p-007",
+   "section": "Results",
+   "text": "Across the 120-pellet cohort, the two-step sintering protocol outperformed the conventional sintering protocol by 28 percent in total conductivity at 25 C, and the improvement persisted after 14 days of storage."
+  },
+  {
+   "paragraph_id": "p-008",
    "section": "Discussion",
-   "text": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C."
+   "text": "We conclude that grain-boundary engineering, rather than compositional change, controls the conductivity of LPSC pellets at room temperature. The two-step schedule leaves a denser interface, and the interface is where the resistance was hiding."
+  },
+  {
+   "paragraph_id": "p-009",
+   "section": "Discussion",
+   "text": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce."
+  },
+  {
+   "paragraph_id": "p-010",
+   "section": "Limitations",
+   "text": "Our pellets come from one precursor batch, so we cannot say whether the 28 percent gain survives a change of supplier. Activation energy determination and long-term cycling were not performed, and we report no value for either."
   }
  ]
 }

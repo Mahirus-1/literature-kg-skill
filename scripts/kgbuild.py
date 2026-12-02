@@ -307,6 +307,32 @@ def _evidence_type(sent):
     return "direct"
 
 
+_ATTR_RE = re.compile(
+    r"(?:described|reported|proposed|shown|suggested|observed|measured|introduced|"
+    r"established|demonstrated|found)\s+by\s+([A-Z][A-Za-z\-]+(?:\s+(?:et\s+al\.?|and\s+[A-Z][A-Za-z\-]+))?)"
+    r"|([A-Z][A-Za-z\-]+\s+et\s+al\.?)"
+    r"|according\s+to\s+([A-Z][A-Za-z\-]+(?:\s+et\s+al\.?)?)")
+
+
+def _attribution_of(sent):
+    """Who the sentence attributes the claim to, when it names someone.
+
+    A citation cue alone is not enough: "we prepared pellets ... using the same
+    protocol described by Zhang et al." asserts our own action and cites the
+    protocol separately. When no cited work can be named, the caller records the
+    citation as unresolved rather than inventing a source.
+    """
+    if not sent:
+        return None
+    m = _ATTR_RE.search(sent)
+    if not m:
+        return None
+    for g in m.groups():
+        if g:
+            return re.sub(r"\s+", " ", g).strip()
+    return None
+
+
 def extract_relations(bundle, mentions, ent_of, paper_ent):
     edges = []
     observations = []
@@ -320,6 +346,16 @@ def extract_relations(bundle, mentions, ent_of, paper_ent):
     def add_edge(subj, pred, obj, ev, **kw):
         if not subj or not obj or subj == obj:
             return None
+        # A "cited" edge must name who it is citing. The sentence is the only
+        # place that can say so; if it does not, the note carries the gap and the
+        # validator keeps the edge but flags the unverified attribution.
+        attribution = kw.get("attribution")
+        note = kw.get("note")
+        if kw.get("evidence_type") == "cited" and not attribution:
+            attribution = _attribution_of(ev[0]["sentence"] if ev else "")
+            if not attribution:
+                note = note or ("citation cue present but the cited work is not named "
+                                "in the sentence; attribution left open")
         cond_sig = "|".join(sorted(c["text"] for c in kw.get("conditions") or []))
         key = (subj, pred, obj, kw.get("value"), cond_sig)
         for e in edges:
@@ -342,14 +378,14 @@ def extract_relations(bundle, mentions, ent_of, paper_ent):
             "direction": "subject->object",
             "evidence_type": kw.get("evidence_type", "direct"),
             "asserted_by_this_paper": kw.get("evidence_type", "direct") == "direct",
-            "attribution": kw.get("attribution"),
+            "attribution": attribution,
             "conditions": kw.get("conditions") or [],
             "value": kw.get("value"), "unit": kw.get("unit"),
             "margin": kw.get("margin"), "polarity": kw.get("polarity", "positive"),
             "confidence": round(kw.get("confidence", 0.6), 2),
             "evidence": ev,
             "undetermined": bool(kw.get("undetermined")),
-            "note": kw.get("note"),
+            "note": note,
         }
         edges.append(e)
         return e
@@ -394,8 +430,13 @@ def extract_relations(bundle, mentions, ent_of, paper_ent):
                                      [ev_for(oi), ev_for(mi)], evidence_type=ev_type,
                                      conditions=conds, confidence=0.8)
                             continue
+                        # A method applied to a dataset or a task is being
+                        # evaluated on it; the verb that says "used" already
+                        # carries that, so requiring an extra evaluation verb in
+                        # the same sentence dropped real pairs for no gain.
                         pred = "evaluated_on" if (mentions[oi]["type"] in ("Dataset", "Task")
-                                                  and _EVAL_CUE.search(sent)) else "uses"
+                                                  and (_EVAL_CUE.search(sent)
+                                                       or _USE_CUE.search(sent))) else "uses"
                         add_edge(ent_of[mi], pred, ent_of[oi], [ev_for(mi), ev_for(oi)],
                                  evidence_type=ev_type, conditions=conds, confidence=0.75)
 

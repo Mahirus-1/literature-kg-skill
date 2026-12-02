@@ -1,0 +1,238 @@
+{
+ "updated_at": "2026-12-02T14:14:31+00:00",
+ "base_graph": "graph_base.json",
+ "added_files": [
+  "secondary-material.json"
+ ],
+ "paper_remap": {
+  "P1": "P2"
+ },
+ "id_stability": {
+  "preserved": 22,
+  "before": 22,
+  "after": 37,
+  "removed": [],
+  "new": [
+   "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+   "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+   "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+   "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "E:DA:icsd@P2",
+   "E:EW:zhang-et-al@P2",
+   "E:MA:li2s@P2",
+   "E:MA:li6ps5cl@P2",
+   "E:ME:outperformed-the-two-step-sintering-protocol",
+   "E:ME:same-rietveld-model-the-original-study",
+   "E:ME:same-two-step-sintering-protocol",
+   "E:ME:the-same-rietveld-model",
+   "E:ME:we-evaluated-x-ray-diffraction",
+   "E:PA:interfacial-resistance-limits-ionic-transpor"
+  ],
+  "preserved_ratio": 1.0
+ },
+ "counts_before": {
+  "entities": 22,
+  "relations": 15
+ },
+ "counts_after": {
+  "entities": 37,
+  "relations": 33
+ },
+ "new_entities": [
+  {
+   "id": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "type": "Conclusion",
+   "canonical": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport."
+  },
+  {
+   "id": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "type": "Conclusion",
+   "canonical": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation."
+  },
+  {
+   "id": "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+   "type": "Conclusion",
+   "canonical": "We conclude that the interfacial arc grows with storage time while the bulk arc stays fixed."
+  },
+  {
+   "id": "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+   "type": "Conclusion",
+   "canonical": "Our results are consistent with the grain-boundary picture of Zhang et al., and we conclude that interface chemistry, not bulk composition, sets the room-temperature limit."
+  },
+  {
+   "id": "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+   "type": "Conclusion",
+   "canonical": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification."
+  },
+  {
+   "id": "E:DA:icsd@P2",
+   "type": "Dataset",
+   "canonical": "ICSD"
+  },
+  {
+   "id": "E:EW:zhang-et-al@P2",
+   "type": "ExternalWork",
+   "canonical": "Zhang et al."
+  },
+  {
+   "id": "E:MA:li6ps5cl@P2",
+   "type": "Material",
+   "canonical": "Li6PS5Cl"
+  },
+  {
+   "id": "E:MA:li2s@P2",
+   "type": "Material",
+   "canonical": "Li2S"
+  },
+  {
+   "id": "E:ME:same-two-step-sintering-protocol",
+   "type": "Method",
+   "canonical": "same two-step sintering protocol"
+  },
+  {
+   "id": "E:ME:same-rietveld-model-the-original-study",
+   "type": "Method",
+   "canonical": "same Rietveld model the original study"
+  },
+  {
+   "id": "E:ME:we-evaluated-x-ray-diffraction",
+   "type": "Method",
+   "canonical": "We evaluated X-ray diffraction"
+  },
+  {
+   "id": "E:ME:the-same-rietveld-model",
+   "type": "Method",
+   "canonical": "the same Rietveld model"
+  },
+  {
+   "id": "E:ME:outperformed-the-two-step-sintering-protocol",
+   "type": "Method",
+   "canonical": "outperformed the two-step sintering protocol"
+  }
+ ],
+ "merged_into_existing": [
+  {
+   "new_entity": "E:ME:electrochemical-impedance-spectroscopy",
+   "into": "E:ME:electrochemical-impedance-spectroscopy",
+   "type": "Method",
+   "canonical": "Electrochemical impedance spectroscopy",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "definition_only",
+   "reason": "same generic method term; the trained model, sample and experimental condition are not verified identical"
+  },
+  {
+   "new_entity": "E:ME:conventional-sintering-protocol",
+   "into": "E:ME:conventional-sintering-protocol",
+   "type": "Method",
+   "canonical": "conventional sintering protocol",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "definition_only",
+   "reason": "same generic method term; the trained model, sample and experimental condition are not verified identical"
+  },
+  {
+   "new_entity": "E:MI:conductivity",
+   "into": "E:MI:conductivity",
+   "type": "Metric",
+   "canonical": "conductivity",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "definition_only",
+   "reason": "same metric definition; operationalisation, split and reporting threshold are not verified identical"
+  }
+ ],
+ "non_merges": [
+  {
+   "type": "Dataset",
+   "surface": "ICSD",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "decision": "kept_separate",
+   "reason": "Dataset is instance-level; the same term in another paper is kept separate",
+   "entity_ids": [
+    "E:DA:icsd@P1",
+    "E:DA:icsd@P2"
+   ]
+  },
+  {
+   "type": "ExternalWork",
+   "surface": "Zhang et al.",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "decision": "kept_separate",
+   "reason": "ExternalWork is instance-level; the same term in another paper is kept separate",
+   "entity_ids": [
+    "E:EW:zhang-et-al@P1",
+    "E:EW:zhang-et-al@P2"
+   ]
+  },
+  {
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "decision": "kept_separate",
+   "reason": "Material is instance-level; the same term in another paper is kept separate",
+   "entity_ids": [
+    "E:MA:li6ps5cl@P1",
+    "E:MA:li6ps5cl@P2"
+   ]
+  },
+  {
+   "type": "Material",
+   "surface": "Li2S",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "decision": "kept_separate",
+   "reason": "Material is instance-level; the same term in another paper is kept separate",
+   "entity_ids": [
+    "E:MA:li2s@P1",
+    "E:MA:li2s@P2"
+   ]
+  }
+ ],
+ "new_relations": 14,
+ "new_mentions": 27,
+ "value_conflicts": [
+  {
+   "conflict_id": "C:e2865946",
+   "kind": "value_disagreement",
+   "predicate": "measures",
+   "subject": "E:ME:electrochemical-impedance-spectroscopy",
+   "object": "E:MI:conductivity",
+   "values": [
+    {
+     "edge_id": "R:me:41884581",
+     "value": "3.1",
+     "unit": "mS cm-1",
+     "papers": [
+      "P1"
+     ]
+    },
+    {
+     "edge_id": "R:me:343b5e4d",
+     "value": "0.8",
+     "unit": "mS cm-1",
+     "papers": [
+      "P2"
+     ]
+    }
+   ],
+   "resolution": "unresolved",
+   "note": "same relation asserted with different values; kept separately, not averaged"
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "status": "answered",
+ "answer": "共 2 个指标有数值观测；其中 1 个指标在跨篇出现数值差异，已保留为并行记录，未做平均或合并。",
+ "detail": {
+  "metrics": [
+   {
+    "metric": "conductivity",
+    "metric_entity": "E:MI:conductivity",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "n_values": 5,
+    "values": [
+     {
+      "paper": "P1",
+      "paragraph_id": "p-001",
+      "value": "3.2",
+      "unit": "mS cm-1",
+      "conditions": [
+       "at 25 C"
+      ],
+      "quote": "The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent."
+     },
+     {
+      "paper": "P1",
+      "paragraph_id": "p-006",
+      "value": "3.1",
+      "unit": "mS cm-1",
+      "conditions": [
+       "at 25 C"
+      ],
+      "quote": "The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C."
+     },
+     {
+      "paper": "P1",
+      "paragraph_id": "p-009",
+      "value": "4.5",
+      "unit": "mS cm-1",
+      "conditions": [
+       "at 700 C"
+      ],
+      "quote": "Zhang et al. reported a conductivity of 4.5 mS cm-1 for Li6PS5Cl, considerably higher than our value, but their pellets were sintered at 700 C and quenched, a schedule we did not reproduce."
+     },
+     {
+      "paper": "P2",
+      "paragraph_id": "q-004",
+      "value": "1.1",
+      "unit": "mS cm-1",
+      "conditions": [
+       "at 25 C"
+      ],
+      "quote": "The pellets reached an ionic conductivity of 1.1 mS cm-1 at 25 C, substantially lower than the 3.2 mS cm-1 reported by Zhang et al. (2023)."
+     },
+     {
+      "paper": "P2",
+      "paragraph_id": "q-006",
+      "value": "0.8",
+      "unit": "mS cm-1",
+      "conditions": [
+       "30 days of storage"
+      ],
+      "quote": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1."
+     }
+    ],
+    "comparable_across_papers": false,
+    "reason_if_not": "不同论文/条件报告的数值不可直接合并为一个结论；仅当指标定义、样本与条件都被证明一致时才可比较"
+   },
+   {
+    "metric": "purity",
+    "metric_entity": "E:MI:purity",
+    "papers": [
+     "P1"
+    ],
+    "n_values": 1,
+    "values": [
+     {
+      "paper": "P1",
+      "paragraph_id": "p-001",
+      "value": "98",
+      "unit": "percent",
+      "conditions": [
+       "at 25 C"
+      ],
+      "quote": "The pellets reached an ionic conductivity of 3.2 mS cm-1 at 25 C, and the phase purity exceeded 98 percent."
+     }
+    ],
+    "comparable_across_papers": false,
+    "reason_if_not": null
+   }
+  ],
+  "divergences": [
+   {
+    "metric_entity": "E:MI:conductivity",
+    "metric": "conductivity",
+    "papers": [
+     "P1",
+     "P2"
+    ],
+    "values": [
+     {
+      "paper": "P1",
+      "value": "3.2",
+      "unit": "mS cm-1",
+      "paragraph_id": "p-001",
+      "conditions": [
+       "at 25 C"
+      ]
+     },
+     {
+      "paper": "P1",
+      "value": "3.1",
+      "unit": "mS cm-1",
+      "paragraph_id": "p-006",
+      "conditions": [
+       "at 25 C"
+      ]
+     },
+     {
+      "paper": "P1",
+      "value": "4.5",
+      "unit": "mS cm-1",
+      "paragraph_id": "p-009",
+      "conditions": [
+       "at 700 C"
+      ]
+     },
+     {
+      "paper": "P2",
+      "value": "1.1",
+      "unit": "mS cm-1",
+      "paragraph_id": "q-004",
+      "conditions": [
+       "at 25 C"
+      ]
+     },
+     {
+      "paper": "P2",
+      "value": "0.8",
+      "unit": "mS cm-1",
+      "paragraph_id": "q-006",
+      "conditions": [
+       "30 days of storage"
+      ]
+     }
+    ],
+    "note": "values differ across papers/conditions; kept separate, no averaging"
+   }
+  ]
+ },
+ "unanswerable": [],
+ "subgraph": {
+  "nodes": [
+   "E:ME:electrochemical-impedance-spectroscopy",
+   "E:MI:conductivity",
+   "E:MI:purity"
+  ],
+  "edges": [
+   {
+    "edge_id": "R:me:41884581",
+    "subject": "E:ME:electrochemical-impedance-spectroscopy",
+    "predicate": "measures",
+    "object": "E:MI:conductivity",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [
+     {
+      "type": "condition",
+      "text": "at 25 C",
+      "span": [
+       284,
+       291
+      ]
+     }
+    ],
+    "value": "3.1",
+    "unit": "mS cm-1",
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.8,
+    "evidence": [
+     {
+      "paper_id": "P1",
+      "paragraph_id": "p-006",
+      "quote": "The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C.",
+      "sentence": "The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C.",
+      "span": [
+       183,
+       195
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   },
+   {
+    "edge_id": "R:me:343b5e4d",
+    "subject": "E:ME:electrochemical-impedance-spectroscopy",
+    "predicate": "measures",
+    "object": "E:MI:conductivity",
+    "direction": "subject->object",
+    "evidence_type": "direct",
+    "asserted_by_this_paper": true,
+    "attribution": null,
+    "conditions": [
+     {
+      "type": "duration",
+      "text": "30 days of storage",
+      "span": [
+       104,
+       122
+      ]
+     }
+    ],
+    "value": "0.8",
+    "unit": "mS cm-1",
+    "margin": null,
+    "polarity": "positive",
+    "confidence": 0.8,
+    "evidence": [
+     {
+      "paper_id": "P2",
+      "paragraph_id": "q-006",
+      "quote": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1.",
+      "sentence": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1.",
+      "span": [
+       132,
+       144
+      ]
+     }
+    ],
+    "undetermined": false,
+    "note": null
+   }
+  ]
+ },
+ "query_id": "Q-metric_values",
+ "preset": "metric_values",
+ "query": "同一指标在不同论文/条件下报告了哪些数值，哪些不可合并",
+ "executed_against": "graph.json",
+ "evidence": [
+  {
+   "edge_id": "R:me:41884581",
+   "predicate": "measures",
+   "subject": "Electrochemical impedance spectroscopy",
+   "object": "conductivity",
+   "paper_id": "P1",
+   "paragraph_id": "p-006",
+   "quote": "The bulk resistance measured by EIS corresponds to a conductivity of 3.1 mS cm-1, and the grain-boundary resistance contributes the remaining 0.1 mS cm-1 at 25 C."
+  },
+  {
+   "edge_id": "R:me:343b5e4d",
+   "predicate": "measures",
+   "subject": "Electrochemical impedance spectroscopy",
+   "object": "conductivity",
+   "paper_id": "P2",
+   "paragraph_id": "q-006",
+   "quote": "Electrochemical impedance spectroscopy was repeated after 30 days of storage, and the conductivity decreased to 0.8 mS cm-1."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "E:ME:electrochemical-impedance-spectroscopy",
+   "type": "Method",
+   "canonical": "Electrochemical impedance spectroscopy",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "merge_scope": "definition_only",
+   "n_mentions": 4
+  },
+  {
+   "id": "E:MI:conductivity",
+   "type": "Metric",
+   "canonical": "conductivity",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "merge_scope": "definition_only",
+   "n_mentions": 12
+  },
+  {
+   "id": "E:MI:purity",
+   "type": "Metric",
+   "canonical": "purity",
+   "papers": [
+    "P1"
+   ],
+   "merge_scope": "paper_scope",
+   "n_mentions": 1
+  }
+ ]
+}

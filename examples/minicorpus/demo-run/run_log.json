@@ -1,0 +1,86 @@
+{
+ "schema_version": "1.0",
+ "n_steps": 6,
+ "steps": [
+  {
+   "step": "load",
+   "at": "2026-12-02T14:14:31+00:00",
+   "files": [
+    "primary-material.json",
+    "secondary-material.json",
+    "material.json"
+   ],
+   "n_papers": 2,
+   "n_paragraphs": 20,
+   "warnings": 0,
+   "duplicates": 20
+  },
+  {
+   "step": "build_base",
+   "at": "2026-12-02T14:14:31+00:00",
+   "papers": [
+    "P1"
+   ],
+   "entities": 22,
+   "relations": 15,
+   "validation_ok": true
+  },
+  {
+   "step": "incremental_update",
+   "at": "2026-12-02T14:14:31+00:00",
+   "added": [
+    "secondary-material.json"
+   ],
+   "id_stability": {
+    "preserved": 22,
+    "before": 22,
+    "after": 37,
+    "removed": [],
+    "new": [
+     "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+     "E:CO:our-results-are-consistent-with-the-grain-bo@P2",
+     "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+     "E:CO:we-conclude-that-the-interfacial-arc-grows-w@P2",
+     "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+     "E:DA:icsd@P2",
+     "E:EW:zhang-et-al@P2",
+     "E:MA:li2s@P2",
+     "E:MA:li6ps5cl@P2",
+     "E:ME:outperformed-the-two-step-sintering-protocol",
+     "E:ME:same-rietveld-model-the-original-study",
+     "E:ME:same-two-step-sintering-protocol",
+     "E:ME:the-same-rietveld-model",
+     "E:ME:we-evaluated-x-ray-diffraction",
+     "E:PA:interfacial-resistance-limits-ionic-transpor"
+    ],
+    "preserved_ratio": 1.0
+   }
+  },
+  {
+   "step": "validate",
+   "at": "2026-12-02T14:14:31+00:00",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "step": "query",
+   "at": "2026-12-02T14:14:31+00:00",
+   "executed": [
+    "Q-inventory",
+    "Q-metric_values",
+    "Q-alias_audit",
+    "Q-contradictions"
+   ],
+   "answered": 4
+  },
+  {
+   "step": "export",
+   "at": "2026-12-02T14:14:31+00:00",
+   "files": [
+    "graph.json",
+    "graph.md"
+   ]
+  }
+ ]
+}
