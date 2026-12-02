@@ -179,12 +179,40 @@ def contract_echo(case, result):
                      if unresolved else "all declared fields resolved")}
 
 
+def _default_input():
+    """First input root that actually exists, else the bundled demo corpus."""
+    for cand in ("/input", "/workspace/input", "/app/input"):
+        if os.path.isdir(cand):
+            return cand
+    here = os.path.dirname(os.path.abspath(__file__))
+    bundled = os.path.join(os.path.dirname(here), "examples", "minicorpus")
+    return bundled if os.path.isdir(bundled) else "/input"
+
+
+def _default_out():
+    """First writable output root; never fails on a missing /app mount."""
+    for cand in ("/app/output", "/workspace/output", "/output"):
+        try:
+            os.makedirs(cand, exist_ok=True)
+        except OSError:
+            continue
+        if os.access(cand, os.W_OK):
+            return cand
+    return os.path.join(os.getcwd(), "output")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--input", default="/input")
-    ap.add_argument("--out", default="/app/output")
+    ap.add_argument("--input", default=None,
+                    help="case directory (default: /input, else the bundled demo corpus)")
+    ap.add_argument("--out", default=None,
+                    help="output directory (default: first writable of /app/output, /workspace/output, ./output)")
     ap.add_argument("--skip-incremental", action="store_true")
     args = ap.parse_args()
+    if args.input is None:
+        args.input = _default_input()
+    if args.out is None:
+        args.out = _default_out()
 
     out = args.out
     os.makedirs(out, exist_ok=True)

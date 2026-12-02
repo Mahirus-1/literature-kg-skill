@@ -1,0 +1,151 @@
+{
+ "updated_at": "2026-12-02T08:41:35+00:00",
+ "base_graph": "graph_base.json",
+ "added_files": [
+  "secondary-material.json"
+ ],
+ "paper_remap": {
+  "P1": "P2"
+ },
+ "id_stability": {
+  "preserved": 14,
+  "before": 14,
+  "after": 21,
+  "removed": [],
+  "new": [
+   "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+   "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "E:EW:zhang-et-al@P2",
+   "E:MA:li2s@P2",
+   "E:MA:li6ps5cl@P2",
+   "E:PA:interfacial-resistance-limits-ionic-transpor"
+  ],
+  "preserved_ratio": 1.0
+ },
+ "counts_before": {
+  "entities": 14,
+  "relations": 7
+ },
+ "counts_after": {
+  "entities": 21,
+  "relations": 15
+ },
+ "new_entities": [
+  {
+   "id": "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+   "type": "Conclusion",
+   "canonical": "Zhang et al. attributed the high conductivity of Li6PS5Cl to bulk transport."
+  },
+  {
+   "id": "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+   "type": "Conclusion",
+   "canonical": "our impedance analysis indicates that the bulk contribution is minor and that grain boundaries dominate, which contradicts the earlier interpretation."
+  },
+  {
+   "id": "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+   "type": "Conclusion",
+   "canonical": "We conclude that the conductivity of Li6PS5Cl pellets is limited by grain boundaries, and that reported values above 3 mS cm-1 should not be transferred to commercial lots without batch-level verification."
+  },
+  {
+   "id": "E:EW:zhang-et-al@P2",
+   "type": "ExternalWork",
+   "canonical": "Zhang et al."
+  },
+  {
+   "id": "E:MA:li6ps5cl@P2",
+   "type": "Material",
+   "canonical": "Li6PS5Cl"
+  },
+  {
+   "id": "E:MA:li2s@P2",
+   "type": "Material",
+   "canonical": "Li2S"
+  }
+ ],
+ "merged_into_existing": [
+  {
+   "new_entity": "E:ME:electrochemical-impedance-spectroscopy",
+   "into": "E:ME:electrochemical-impedance-spectroscopy",
+   "type": "Method",
+   "canonical": "Electrochemical impedance spectroscopy",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "definition_only",
+   "reason": "same generic method term; the trained model, sample and experimental condition are not verified identical"
+  },
+  {
+   "new_entity": "E:MI:conductivity",
+   "into": "E:MI:conductivity",
+   "type": "Metric",
+   "canonical": "conductivity",
+   "papers": [
+    "P2"
+   ],
+   "merge_scope": "definition_only",
+   "reason": "same metric definition; operationalisation, split and reporting threshold are not verified identical"
+  }
+ ],
+ "non_merges": [
+  {
+   "type": "ExternalWork",
+   "surface": "Zhang et al.",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "decision": "kept_separate",
+   "reason": "ExternalWork is instance-level; the same term in another paper is kept separate",
+   "entity_ids": [
+    "E:EW:zhang-et-al@P1",
+    "E:EW:zhang-et-al@P2"
+   ]
+  },
+  {
+   "type": "Material",
+   "surface": "Li6PS5Cl",
+   "papers": [
+    "P1",
+    "P2"
+   ],
+   "decision": "kept_separate",
+   "reason": "Material is instance-level; the same term in another paper is kept separate",
+   "entity_ids": [
+    "E:MA:li6ps5cl@P1",
+    "E:MA:li6ps5cl@P2"
+   ]
+  }
+ ],
+ "new_relations": 6,
+ "new_mentions": 15,
+ "value_conflicts": [
+  {
+   "conflict_id": "C:642afbf7",
+   "kind": "value_disagreement",
+   "predicate": "measures",
+   "subject": "E:ME:electrochemical-impedance-spectroscopy",
+   "object": "E:MI:conductivity",
+   "values": [
+    {
+     "edge_id": "R:me:580fcd12",
+     "value": "3.1",
+     "unit": "mS cm-1",
+     "papers": [
+      "P1"
+     ]
+    },
+    {
+     "edge_id": "R:me:343b5e4d",
+     "value": "0.8",
+     "unit": "mS cm-1",
+     "papers": [
+      "P2"
+     ]
+    }
+   ],
+   "resolution": "unresolved",
+   "note": "same relation asserted with different values; kept separately, not averaged"
+  }
+ ]
+}

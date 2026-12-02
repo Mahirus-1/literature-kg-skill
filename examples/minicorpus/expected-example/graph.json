@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "built_at": "2026-11-27T07:43:16+00:00",
+ "built_at": "2026-12-02T08:41:35+00:00",
  "papers": {
   "P1": {
    "source_id": "P1",
@@ -2222,7 +2222,7 @@
   }
  },
  "update_log": {
-  "updated_at": "2026-11-27T07:43:16+00:00",
+  "updated_at": "2026-12-02T08:41:35+00:00",
   "base_graph": "graph_base.json",
   "added_files": [
    "secondary-material.json"
