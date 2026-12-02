@@ -1,15 +1,6 @@
 ---
 name: weekly-skill
-description: >
-  Build an evidence-bound literature knowledge graph from the paper material a case supplies
-  (JSON / JSONL / JATS XML / Markdown / extracted PDF text). Extracts entities and relations with
-  verbatim quotes and paragraph ids, resolves aliases under an explicit merge policy (never merging
-  a material sample or dataset across papers by name), answers real queries with their evidence,
-  and adds a paper incrementally without renumbering existing nodes. Use when the task mentions
-  文献知识图谱 / knowledge graph construction / entity-relation extraction from papers / 证据绑定 /
-  实体对齐 / 跨篇合并 / nanopublication-style claims with provenance.
-license: MIT
-version: 1.0.0
+description: Build an evidence-bound literature knowledge graph from the paper material a case supplies (JSON / JSONL / JATS XML / Markdown / extracted PDF text). Extracts entities and relations with verbatim quotes and paragraph ids, resolves aliases under an explicit merge policy that never merges a material sample or dataset across papers by name, answers real queries with their evidence, and adds a paper incrementally without renumbering existing nodes. Use when the task mentions 文献知识图谱 / knowledge graph construction / entity-relation extraction from papers / 证据绑定 / 实体对齐 / 跨篇合并 / nanopublication-style claims with provenance.
 ---
 
 # 文献知识图谱构建（证据绑定型）
