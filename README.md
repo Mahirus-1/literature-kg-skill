@@ -23,7 +23,7 @@
 python3 scripts/run_case.py --input /input --out /app/output
 
 # 等价入口（平台 bundle 约定在 src/ 下找 entrypoint，此文件只转发参数）
-python3 src/reproduce.py --input /input --out /app/output
+python3 scripts/run_case.py --input /input --out /app/output
 
 # 用示例语料验证安装是否正常
 python3 tests/smoke_test.py
