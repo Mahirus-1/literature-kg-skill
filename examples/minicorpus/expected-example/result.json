@@ -2,7 +2,7 @@
  "case_id": "demo-minicorpus-001",
  "status": "success",
  "status_reasons": [],
- "generated_at": "2026-12-02T08:41:35+00:00",
+ "generated_at": "2026-12-02T10:20:15+00:00",
  "skill_version": "1.0.0",
  "runtime": {
   "model_requests": 0,
@@ -91,9 +91,7 @@
   "files": [
    "graph.json",
    "graph_nodelink.json",
-   "nodes.csv",
-   "edges.csv",
-   "evidence.jsonl",
+   "evidence.json",
    "graph.md",
    "evidence_report.md"
   ],
@@ -2803,7 +2801,7 @@
  ],
  "evidence_index": {
   "n_records": 15,
-  "file": "evidence.jsonl",
+  "file": "evidence.json",
   "position_kind": "jats_paragraph_id",
   "sample": [
    {
@@ -3004,7 +3002,7 @@
   "candidates": []
  },
  "incremental_update": {
-  "updated_at": "2026-12-02T08:41:35+00:00",
+  "updated_at": "2026-12-02T10:20:15+00:00",
   "base_graph": "graph_base.json",
   "added_files": [
    "secondary-material.json"
@@ -3437,7 +3435,7 @@
  "log": [
   {
    "step": "load",
-   "at": "2026-12-02T08:41:35+00:00",
+   "at": "2026-12-02T10:20:15+00:00",
    "files": [
     "primary-material.json",
     "secondary-material.json",
@@ -3450,7 +3448,7 @@
   },
   {
    "step": "build_base",
-   "at": "2026-12-02T08:41:35+00:00",
+   "at": "2026-12-02T10:20:15+00:00",
    "papers": [
     "P1"
    ],
@@ -3460,7 +3458,7 @@
   },
   {
    "step": "incremental_update",
-   "at": "2026-12-02T08:41:35+00:00",
+   "at": "2026-12-02T10:20:15+00:00",
    "added": [
     "secondary-material.json"
    ],
@@ -3483,14 +3481,14 @@
   },
   {
    "step": "validate",
-   "at": "2026-12-02T08:41:35+00:00",
+   "at": "2026-12-02T10:20:15+00:00",
    "ok": true,
    "errors": 0,
    "warnings": 0
   },
   {
    "step": "query",
-   "at": "2026-12-02T08:41:35+00:00",
+   "at": "2026-12-02T10:20:15+00:00",
    "executed": [
     "Q-inventory",
     "Q-metric_values",
@@ -3501,12 +3499,10 @@
   },
   {
    "step": "export",
-   "at": "2026-12-02T08:41:35+00:00",
+   "at": "2026-12-02T10:20:15+00:00",
    "files": [
-    "edges.csv",
     "graph.json",
-    "graph.md",
-    "nodes.csv"
+    "graph.md"
    ]
   }
  ],

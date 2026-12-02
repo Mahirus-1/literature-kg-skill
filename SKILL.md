@@ -74,8 +74,7 @@ python3 scripts/kg_export.py --graph /app/output/graph.json --out /app/output
 | `result.json` | 全量结果：`case_id`/`status`/`entities`/`relations`/`observations`/`queries`/`alias_resolution`/`incremental_update`/`uncertainty`/`change_records`/`contract_echo`/`self_check` |
 | `graph.json` | 图谱本体（节点、边、提及、观测、别名、冲突） |
 | `graph_nodelink.json` | 通用 node-link 视图，可直接喂给图可视化 |
-| `nodes.csv` / `edges.csv` | 表格视图，一行一个节点/边，带首个证据指针 |
-| `evidence.jsonl` | 一行一条证据（边证据 + 提及证据） |
+| `evidence.json` | 全部证据记录（边证据 + 提及证据），逐条可回查 |
 | `graph.md` | Mermaid 图 + 实体表 + 别名处置表，浏览器可读 |
 | `evidence_report.md` | 逐条边的原文引用索引 |
 | `queries/*.json` + `queries/queries.md` | 每个查询的结果、子图、证据、无法回答项 |
@@ -92,7 +91,7 @@ python3 scripts/kg_export.py --graph /app/output/graph.json --out /app/output
    - `success`：交给评审；
    - `partial`：看原因（校验错误 / 查询不足 / 只有一篇论文），按下面"失败处理"补救；
    - `failed`：`reason` 字段给出机器可读原因（`NO_MATERIAL_FOUND` / `NO_PARAGRAPH_PARSED` / `NO_TEXT_EXTRACTOR`）。
-4. 抽查 3 条边：拿 `evidence.jsonl` 里的 `quote` 回原文段落 `grep`，确认逐字一致。
+4. 抽查 3 条边：拿 `evidence.json` 里 `records[].quote` 回原文段落 `grep`，确认逐字一致。
 5. 只有需要人工判断时才动模型：例如两篇论文是否用了"同一批样品"这类材料里没写明的事——这类问题**不要**改图谱，
    让它留在 `uncertainty.conflicts` / `alias_resolution.non_merges` 里。
 
@@ -128,7 +127,7 @@ scripts/
   kg_update.py                增量加入论文，ID 稳定性
   kg_validate.py              逐字引文硬校验
   kg_query.py                 查询引擎与 4 个预置查询
-  kg_export.py                csv / jsonl / mermaid / 证据索引
+  kg_export.py                json 导出 / mermaid / 证据索引（--csv 另出表格）
   run_case.py                 一条命令跑完
 reference/
   entity-relation-schema.md   实体与关系类型、方向、适用条件

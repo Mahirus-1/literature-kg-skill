@@ -14,7 +14,7 @@
 | 抽得准 | 实体是原文切片，`span` 指回原始字符串；抽不到就丢 | `kg_validate.py` V2/V4 |
 | 连得对 | 只有显式谓词/比较/对比/引用线索才建边，共现不建边 | `kgbuild.extract_relations` |
 | 对得齐 | 实例级对象永不跨篇合并；合并且仅 `definition_only` | `kg_update.can_merge`、`alias.non_merges` |
-| 查得到、回得去 | 4 个真实查询 + 每个节点每条边的段落级证据 | `queries/`、`evidence.jsonl` |
+| 查得到、回得去 | 4 个真实查询 + 每个节点每条边的段落级证据 | `queries/`、`evidence.json` |
 
 ## 快速开始
 
@@ -60,8 +60,8 @@ python3 tests/smoke_test.py
   result.md                一页人读摘要
   graph.json               图谱本体（entities / mentions / relations / observations / alias）
   graph_nodelink.json      通用 node-link 视图
-  nodes.csv edges.csv      表格视图
-  evidence.jsonl           一行一条证据
+  [--csv] nodes.csv edges.csv   表格视图，加 --csv 才生成
+  evidence.json            全部证据记录（边证据 + 提及证据）
   graph.md                 Mermaid 图 + 实体表 + 别名处置表
   evidence_report.md       逐条边的原文引用索引
   queries/                 每个查询的结果、子图、证据、无法回答项

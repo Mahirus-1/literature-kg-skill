@@ -11,7 +11,7 @@ It performs, in order and without asking a model anything:
    2. build the graph from the first paper alone, and validate it
    3. add the remaining papers incrementally, and validate again
    4. run four real queries and store each result with its evidence
-   5. export readable artefacts (csv, jsonl, mermaid, evidence report)
+   5. export readable artefacts (json tables, mermaid, evidence report)
    6. write result.json against every field the case declares, plus honest uncertainty
 
 Everything it could not do is written down instead of being guessed.
@@ -208,6 +208,8 @@ def main():
     ap.add_argument("--out", default=None,
                     help="output directory (default: first writable of /app/output, /workspace/output, ./output)")
     ap.add_argument("--skip-incremental", action="store_true")
+    ap.add_argument("--csv", action="store_true",
+                    help="also write nodes.csv / edges.csv table views")
     args = ap.parse_args()
     if args.input is None:
         args.input = _default_input()
@@ -301,7 +303,8 @@ def main():
     step("query", executed=[q["query_id"] for q in queries],
          answered=sum(1 for q in queries if q["status"] == "answered"))
 
-    exported = kg_export.export(os.path.join(out, "graph.json"), out)
+    exported = kg_export.export(os.path.join(out, "graph.json"), out,
+                                include_csv=args.csv)
     step("export", files=sorted(os.path.basename(v) for v in exported.values()
                                 if isinstance(v, str)))
 
@@ -363,8 +366,9 @@ def main():
                               if isinstance(case, dict) and case.get("root_doi") else None),
         },
         "graph": {"stats": graph["stats"],
-                  "files": ["graph.json", "graph_nodelink.json", "nodes.csv", "edges.csv",
-                            "evidence.jsonl", "graph.md", "evidence_report.md"],
+                  "files": (["graph.json", "graph_nodelink.json",
+                             "evidence.json", "graph.md", "evidence_report.md"]
+                            + (["nodes.csv", "edges.csv"] if args.csv else [])),
                   "schema_version": graph.get("schema_version")},
         "entities": graph["entities"],
         "relations": graph["relations"],
@@ -372,7 +376,7 @@ def main():
         "queries": queries,
         "evidence_index": {
             "n_records": sum(len(r.get("evidence") or []) for r in graph["relations"]),
-            "file": "evidence.jsonl",
+            "file": "evidence.json",
             "position_kind": "jats_paragraph_id",
             "sample": [{"edge_id": r["edge_id"], "paper_id": e["paper_id"],
                         "paragraph_id": e["paragraph_id"], "quote": e["quote"][:220]}
@@ -421,12 +425,14 @@ def main():
         json.dump(validation, fh, ensure_ascii=False, indent=1)
     with open(os.path.join(out, "result.md"), "w", encoding="utf-8") as fh:
         fh.write(render_markdown(result))
-    # named .jsonl, not .log: the platform's bundle intake treats everything under
-    # results/ as a "skill resource" and rejects unknown extensions, so a .log
-    # here fails the whole package before it is ever run.
-    with open(os.path.join(out, "run_log.jsonl"), "w", encoding="utf-8") as fh:
-        for r in log:
-            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    # Plain .json, and for a reason: the platform's bundle intake treats every
+    # file under results/ and outputs/ as a "skill resource" and rejects
+    # extensions outside its allow list. Both .log and .jsonl were refused there,
+    # which fails the whole package before the skill is ever run. The steps are
+    # the same; only the container is an array.
+    with open(os.path.join(out, "run_log.json"), "w", encoding="utf-8") as fh:
+        json.dump({"schema_version": "1.0", "n_steps": len(log), "steps": log},
+                  fh, ensure_ascii=False, indent=1)
 
     print(json.dumps({"status": status, "case_id": case_id,
                       "stats": graph["stats"],

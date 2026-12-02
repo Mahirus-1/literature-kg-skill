@@ -4,7 +4,7 @@
 
 1. **看规模**：`result.summary.one_line` 一句话是否与材料量级相符（2 篇 / 12 段 / 20 节点是合理的；
    2 篇 / 12 段 / 200 节点通常意味着误抽）。
-2. **抽查引文**：从 `evidence.jsonl` 随机取 3 行，把 `quote` 粘回原文段落搜索，必须逐字命中。
+2. **抽查引文**：从 `evidence.json` 的 `records` 随机取 3 条，把 `quote` 粘回原文段落搜索，必须逐字命中。
 3. **看同名处置**：`alias_resolution.non_merges` 是否包含所有实例级同名对象；
    `merges` 里每条是否都有 `merge_scope`。
 4. **看数值**：`observations` 里同指标不同值是否都保留；有没有出现"平均"字样。
@@ -48,7 +48,7 @@
 ```bash
 python3 scripts/kg_export.py --graph out_a/graph.json --out out_a
 python3 scripts/kg_export.py --graph out_b/graph.json --out out_b
-# 比较 nodes.csv 的 (type, canonical) 与 edges.csv 的 (predicate, subject, object)
+# 加 --csv 后比较 nodes.csv 的 (type, canonical) 与 edges.csv 的 (predicate, subject, object)
 ```
 
 允许的差异：表面变体（同一对象不同写法）；不允许的差异：一方建了边另一方没有，

@@ -4,9 +4,9 @@
 kg_export.py - readable artefacts a reviewer can open without the skill.
 
 Outputs
-    nodes.csv          one row per entity (id, type, canonical, papers, scope)
-    edges.csv          one row per relation with its first evidence pointer
-    evidence.jsonl     one JSON object per evidence record (edge or mention)
+    nodes.csv          one row per entity (id, type, canonical, papers, scope) [-–csv only]
+    edges.csv          one row per relation with its first evidence pointer  [--csv only]
+    evidence.json      every evidence record (edge or mention) in one array
     graph.md           Mermaid diagram + tables, readable in any browser
     evidence_report.md human index: every edge, its quote, its paragraph id
 
@@ -94,27 +94,37 @@ def write_csv(graph, out_dir):
 
 
 def write_evidence(graph, out_dir):
-    n = 0
-    with open(os.path.join(out_dir, "evidence.jsonl"), "w", encoding="utf-8") as fh:
-        for r in graph["relations"]:
-            for ev in r.get("evidence") or []:
-                fh.write(json.dumps({
-                    "kind": "relation", "edge_id": r["edge_id"], "predicate": r["predicate"],
-                    "subject": r["subject"], "object": r["object"],
-                    "evidence_type": r["evidence_type"],
-                    "paper_id": ev["paper_id"], "paragraph_id": ev["paragraph_id"],
-                    "quote": ev["quote"], "position_kind": "jats_paragraph_id",
-                }, ensure_ascii=False) + "\n")
-                n += 1
-        for m in graph.get("mentions", []):
-            fh.write(json.dumps({
-                "kind": "mention", "mention_id": m["mention_id"], "entity_id": m["entity_id"],
-                "type": m["type"], "surface": m["surface"], "span": m["span"],
-                "paper_id": m["paper_id"], "paragraph_id": m["paragraph_id"],
-                "quote": m["quote"], "position_kind": m.get("position_kind"),
-            }, ensure_ascii=False) + "\n")
-            n += 1
-    return n
+    """Every evidence record in one JSON document, relations first then mentions.
+
+    It used to be one JSON object per line (evidence.jsonl). The platform's
+    bundle intake whitelists extensions and .jsonl is not on the list, so the
+    file failed the format precheck before the skill was ever executed. The
+    records are unchanged; only the container is an array.
+    """
+    records = []
+    for r in graph["relations"]:
+        for ev in r.get("evidence") or []:
+            records.append({
+                "kind": "relation", "edge_id": r["edge_id"], "predicate": r["predicate"],
+                "subject": r["subject"], "object": r["object"],
+                "evidence_type": r["evidence_type"],
+                "paper_id": ev["paper_id"], "paragraph_id": ev["paragraph_id"],
+                "quote": ev["quote"], "position_kind": "jats_paragraph_id",
+            })
+    for m in graph.get("mentions", []):
+        records.append({
+            "kind": "mention", "mention_id": m["mention_id"], "entity_id": m["entity_id"],
+            "type": m["type"], "surface": m["surface"], "span": m["span"],
+            "paper_id": m["paper_id"], "paragraph_id": m["paragraph_id"],
+            "quote": m["quote"], "position_kind": m.get("position_kind"),
+        })
+    payload = {"schema_version": "1.0", "n_records": len(records),
+               "note": "one record per relation-evidence and per entity mention; "
+                       "position is a JATS paragraph id, never a PDF page",
+               "records": records}
+    with open(os.path.join(out_dir, "evidence.json"), "w", encoding="utf-8") as fh:
+        json.dump(payload, fh, ensure_ascii=False, indent=1)
+    return len(records)
 
 
 def write_mermaid(graph, out_dir, max_nodes=40, max_edges=80):
@@ -205,7 +215,7 @@ def write_evidence_report(graph, out_dir):
         fh.write("\n".join(lines) + "\n")
 
 
-def export(graph_path, out_dir):
+def export(graph_path, out_dir, include_csv=False):
     with open(graph_path, "r", encoding="utf-8") as fh:
         graph = json.load(fh)
     os.makedirs(out_dir, exist_ok=True)
@@ -213,13 +223,24 @@ def export(graph_path, out_dir):
         json.dump(graph, fh, ensure_ascii=False, indent=1)
     with open(os.path.join(out_dir, "graph_nodelink.json"), "w", encoding="utf-8") as fh:
         json.dump(node_link(graph), fh, ensure_ascii=False, indent=1)
-    write_csv(graph, out_dir)
+    if include_csv:
+        write_csv(graph, out_dir)
+    else:
+        # a previous run may have left tables behind; the default artefact set
+        # is JSON/Markdown only
+        for stale in ("nodes.csv", "edges.csv"):
+            p = os.path.join(out_dir, stale)
+            if os.path.exists(p):
+                os.remove(p)
     n_ev = write_evidence(graph, out_dir)
     write_mermaid(graph, out_dir)
     write_evidence_report(graph, out_dir)
-    return {"graph.json": graph_path, "nodes.csv": os.path.join(out_dir, "nodes.csv"),
-            "edges.csv": os.path.join(out_dir, "edges.csv"),
-            "evidence.jsonl": n_ev, "graph.md": os.path.join(out_dir, "graph.md")}
+    out = {"graph.json": graph_path,
+           "evidence.json": n_ev, "graph.md": os.path.join(out_dir, "graph.md")}
+    if include_csv:
+        out["nodes.csv"] = os.path.join(out_dir, "nodes.csv")
+        out["edges.csv"] = os.path.join(out_dir, "edges.csv")
+    return out
 
 
 def main():

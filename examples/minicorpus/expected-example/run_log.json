@@ -1,0 +1,78 @@
+{
+ "schema_version": "1.0",
+ "n_steps": 6,
+ "steps": [
+  {
+   "step": "load",
+   "at": "2026-12-02T10:20:15+00:00",
+   "files": [
+    "primary-material.json",
+    "secondary-material.json",
+    "material.json"
+   ],
+   "n_papers": 2,
+   "n_paragraphs": 12,
+   "warnings": 0,
+   "duplicates": 12
+  },
+  {
+   "step": "build_base",
+   "at": "2026-12-02T10:20:15+00:00",
+   "papers": [
+    "P1"
+   ],
+   "entities": 14,
+   "relations": 7,
+   "validation_ok": true
+  },
+  {
+   "step": "incremental_update",
+   "at": "2026-12-02T10:20:15+00:00",
+   "added": [
+    "secondary-material.json"
+   ],
+   "id_stability": {
+    "preserved": 14,
+    "before": 14,
+    "after": 21,
+    "removed": [],
+    "new": [
+     "E:CO:our-impedance-analysis-indicates-that-the-bu@P2",
+     "E:CO:we-conclude-that-the-conductivity-of-li6ps5c@P2",
+     "E:CO:zhang-et-al-attributed-the-high-conductivity@P2",
+     "E:EW:zhang-et-al@P2",
+     "E:MA:li2s@P2",
+     "E:MA:li6ps5cl@P2",
+     "E:PA:interfacial-resistance-limits-ionic-transpor"
+    ],
+    "preserved_ratio": 1.0
+   }
+  },
+  {
+   "step": "validate",
+   "at": "2026-12-02T10:20:15+00:00",
+   "ok": true,
+   "errors": 0,
+   "warnings": 0
+  },
+  {
+   "step": "query",
+   "at": "2026-12-02T10:20:15+00:00",
+   "executed": [
+    "Q-inventory",
+    "Q-metric_values",
+    "Q-alias_audit",
+    "Q-contradictions"
+   ],
+   "answered": 4
+  },
+  {
+   "step": "export",
+   "at": "2026-12-02T10:20:15+00:00",
+   "files": [
+    "graph.json",
+    "graph.md"
+   ]
+  }
+ ]
+}
