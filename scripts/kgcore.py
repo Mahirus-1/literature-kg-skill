@@ -304,7 +304,35 @@ def _collect_json(node, ctx, out, depth=0):
                 _collect_json(v, c, out, depth + 1)
     elif isinstance(node, list):
         for v in node:
-            _collect_json(v, ctx, out, depth + 1)
+            if isinstance(v, str) and _looks_like_prose(v):
+                # A material file may list paragraphs as bare strings rather than
+                # as {"paragraph_id", "text"} objects. Those are real paragraphs
+                # and dropping them loses the whole paper.
+                out.append({
+                    "paragraph_id": None,
+                    "text": v.strip(),
+                    "section": ctx.get("section"),
+                    "kind": "p",
+                    "doi": ctx.get("doi"),
+                    "title": ctx.get("title"),
+                    "authors": ctx.get("authors"),
+                    "license": ctx.get("license"),
+                })
+            else:
+                _collect_json(v, ctx, out, depth + 1)
+
+
+def _looks_like_prose(s):
+    """Is this bare string a paragraph, or a label/author/keyword?"""
+    t = s.strip()
+    if len(t) < 40:
+        return False
+    if t.count(" ") < 5:
+        return False
+    # author lists and keyword lists are short comma runs, not sentences
+    if t.count(",") > max(6, len(t) // 40) and "." not in t:
+        return False
+    return any(ch.isalpha() for ch in t) and ("." in t or "。" in t or len(t) > 120)
 
 
 def _local(tag):

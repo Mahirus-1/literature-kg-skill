@@ -1,6 +1,6 @@
 {
  "ok": true,
- "strict": false,
+ "strict": true,
  "stats": {
   "n_mentions": 64,
   "n_mentions_checked": 64,

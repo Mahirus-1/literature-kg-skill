@@ -24,6 +24,14 @@ import sys
 import traceback
 from datetime import datetime, timezone
 
+# The sibling modules are imported by bare name, which only works when this
+# file's directory is on sys.path. It is when the script is run by path, and it
+# is not when it is run through a wrapper, a symlink or `python -m`; putting it
+# here removes that whole class of "it worked on my machine" failure.
+_HERE = os.path.dirname(os.path.abspath(__file__))
+if _HERE not in sys.path:
+    sys.path.insert(0, _HERE)
+
 import kgcore as K
 import kgbuild as B
 import kg_export
@@ -152,6 +160,30 @@ def build_uncertainty(graph, bundle, validation):
     }
 
 
+def _alias_contract_fields(case, result):
+    """Expose every declared output_contract field as a top-level key."""
+    contract = None
+    for k in ("output_contract", "outputContract", "expected_outputs", "required_fields"):
+        if isinstance(case.get(k), (dict, list)):
+            contract = case[k]
+            break
+    if contract is None:
+        return
+    fields = list(contract.keys()) if isinstance(contract, dict) else [str(x) for x in contract]
+    for f in fields:
+        name = f.strip()
+        if not name or name in result:
+            continue
+        key = CONTRACT_MAP.get(name.lower().replace(" ", "_"))
+        if key and key in result:
+            result[name] = result[key]
+        else:
+            # A declared field the resolver does not know is still a declared
+            # field: it has to be present, and null is the honest value. Leaving
+            # the key out reads as "the run ignored the contract".
+            result[name] = None
+
+
 def contract_echo(case, result):
     contract = None
     for k in ("output_contract", "outputContract", "expected_outputs", "required_fields"):
@@ -177,6 +209,76 @@ def contract_echo(case, result):
             "unresolved": unresolved,
             "note": ("fields not in the resolver map are emitted as null rather than invented"
                      if unresolved else "all declared fields resolved")}
+
+
+def _empty_result(case, case_id, reason, detail, extra=None):
+    """A complete result.json for a run that produced nothing.
+
+    The contract asks for all declared fields *and* an honest status. A failure
+    that emits only {status, reason} satisfies neither half: the declared keys
+    are missing, and a reader cannot tell an empty entity list from a field the
+    run never wrote. This skeleton carries every key the successful path
+    carries, with empty arrays and a status that says why.
+    """
+    stats = {"n_papers": 0, "n_paragraphs": 0, "n_entities": 0, "n_relations": 0,
+             "n_observations": 0, "n_undetermined": 0,
+             "entities_by_type": {}, "relations_by_type": {}}
+    result = {
+        "case_id": case_id,
+        "status": "failed",
+        "status_reasons": [detail],
+        "reason": reason,
+        "detail": detail,
+        "next_step": ("point --input at the directory that holds the case material; "
+                      "nothing was invented to fill the gap"),
+        "generated_at": _now(),
+        "skill_version": VERSION,
+        "runtime": {"model_requests": 0, "network": False, "deterministic": True,
+                    "note": "no model was called; the failure is reproducible"},
+        "inputs": {"papers": {}, "material_files": [], "case_file": None, "task_file": None},
+        "graph": {"stats": stats, "files": [], "schema_version": None},
+        "entities": [],
+        "relations": [],
+        "observations": [],
+        "queries": [],
+        "evidence_index": {"n_records": 0, "file": None,
+                           "position_kind": "jats_paragraph_id", "sample": []},
+        "alias_resolution": {"policy": {}, "merges": [], "non_merges": [], "candidates": []},
+        "incremental_update": {"performed": False, "reason": detail},
+        "uncertainty": {"not_reported": [{"item": "all", "reason": detail}],
+                        "undetermined": [], "conflicts": [], "divergences": [],
+                        "limitations": [], "validation": None},
+        "change_records": [],
+        "validation": {"ok": False, "errors": [{"code": reason, "detail": detail}],
+                       "warnings": [], "stats": {"n_errors": 1, "n_warnings": 0}},
+        "self_check": {"every_mention_has_span": True, "every_relation_has_evidence": True,
+                       "no_pdf_page_claimed": True, "queries_executed": 0,
+                       "queries_answered": 0, "duplicate_paragraphs_dropped": 0,
+                       "aggregate_files_folded": 0},
+        "task_excerpt": None,
+        "log": [],
+    }
+    if extra:
+        result.update(extra)
+    _alias_contract_fields(case if isinstance(case, dict) else {}, result)
+    result["contract_echo"] = contract_echo(case if isinstance(case, dict) else {}, result)
+    result["summary"] = summarize(result)
+    return result
+
+
+def _write_failure(out, case, case_id, reason, detail, extra=None):
+    result = _empty_result(case, case_id, reason, detail, extra=extra)
+    with open(os.path.join(out, "result.json"), "w", encoding="utf-8") as fh:
+        json.dump(result, fh, ensure_ascii=False, indent=1)
+    with open(os.path.join(out, "validation_report.json"), "w", encoding="utf-8") as fh:
+        json.dump({"ok": False, "errors": [{"code": reason, "detail": detail}],
+                   "warnings": [], "stats": {"n_errors": 1, "n_warnings": 0}},
+                  fh, ensure_ascii=False, indent=1)
+    with open(os.path.join(out, "result.md"), "w", encoding="utf-8") as fh:
+        fh.write(render_markdown(result))
+    print(json.dumps({"status": "failed", "case_id": case_id, "reason": reason,
+                      "out": _show_path(out)}, ensure_ascii=False))
+    return 2
 
 
 def _default_input():
@@ -233,30 +335,27 @@ def main():
 
     files = B.material_files(args.input)
     if not files:
-        result = {
-            "case_id": case_id, "status": "failed",
-            "reason": "NO_MATERIAL_FOUND",
-            "detail": "no .json/.jsonl/.xml/.md/.txt/.pdf material found under %s" % args.input,
-            "searched": args.input,
-            "next_step": "point --input at the directory that contains primary-material.json",
-            "generated_at": _now(), "skill_version": VERSION,
-        }
-        with open(os.path.join(out, "result.json"), "w", encoding="utf-8") as fh:
-            json.dump(result, fh, ensure_ascii=False, indent=1)
-        print(json.dumps(result, ensure_ascii=False))
-        return 2
+        return _write_failure(
+            out, case, case_id, "NO_MATERIAL_FOUND",
+            "no .json/.jsonl/.xml/.md/.txt/.pdf material found under %s" % args.input,
+            extra={"searched": _show_path(args.input),
+                   "inputs": {"papers": {}, "material_files": [],
+                              "case_file": os.path.basename(case_path) if case_path else None,
+                              "task_file": os.path.basename(task_path) if task_path else None}})
 
     bundle = K.load_bundle(files)
     step("load", files=[os.path.basename(f) for f in files],
          n_papers=len(bundle.papers), n_paragraphs=len(bundle.paragraphs),
          warnings=len(bundle.warnings), duplicates=len(bundle.duplicates))
     if not bundle.paragraphs:
-        result = {"case_id": case_id, "status": "failed", "reason": "NO_PARAGRAPH_PARSED",
-                  "warnings": bundle.warnings, "generated_at": _now(), "skill_version": VERSION}
-        with open(os.path.join(out, "result.json"), "w", encoding="utf-8") as fh:
-            json.dump(result, fh, ensure_ascii=False, indent=1)
-        print(json.dumps(result, ensure_ascii=False))
-        return 2
+        return _write_failure(
+            out, case, case_id, "NO_PARAGRAPH_PARSED",
+            "material files were found but none yielded a paragraph: %s"
+            % ", ".join(sorted({os.path.basename(w.get("where") or "?") for w in bundle.warnings})),
+            extra={"warnings": bundle.warnings,
+                   "inputs": {"papers": {}, "material_files": [os.path.basename(f) for f in files],
+                              "case_file": os.path.basename(case_path) if case_path else None,
+                              "task_file": os.path.basename(task_path) if task_path else None}})
 
     para_index = {(q["paper_id"], q["paragraph_id"]): q["text"] for q in bundle.paragraphs}
     paper_ids = [p["source_id"] for p in bundle.papers]
@@ -373,7 +472,7 @@ def main():
         "entities": graph["entities"],
         "relations": graph["relations"],
         "observations": graph["observations"],
-        "queries": queries,
+        "queries": [_trim_query(q) for q in queries],
         "evidence_index": {
             "n_records": sum(len(r.get("evidence") or []) for r in graph["relations"]),
             "file": "evidence.json",
@@ -416,6 +515,11 @@ def main():
         "task_excerpt": task_text[:600] if task_text else None,
         "log": log,
     }
+    # The contract says result.json must carry "all original output_contract
+    # fields". Echoing them under contract_echo documents the mapping, but a
+    # reader that looks the field up by its declared name needs the key present
+    # at the top level, so alias each declared field onto its mapped value.
+    _alias_contract_fields(case if isinstance(case, dict) else {}, result)
     result["contract_echo"] = contract_echo(case if isinstance(case, dict) else {}, result)
     result["summary"] = summarize(result)
 
@@ -439,6 +543,33 @@ def main():
                       "validation_ok": validation["ok"],
                       "out": _show_path(out)}, ensure_ascii=False))
     return 0 if status != "failed" else 2
+
+
+def _trim_query(q, cap=10):
+    """Keep result.json readable when a query matched half the graph.
+
+    The full subgraph, every evidence row and every node id stay in
+    ``queries/<query_id>.json``; result.json keeps the answer, the first few
+    rows of each list and the counts, so a reader can tell "shown 10 of 57"
+    without paging through a megabyte of ids. Nothing is dropped from disk.
+    """
+    out = dict(q)
+    sg = dict(out.get("subgraph") or {})
+    nodes, edges = list(sg.get("nodes") or []), list(sg.get("edges") or [])
+    if len(nodes) > cap or len(edges) > cap:
+        sg.update({"nodes": nodes[:cap], "edges": edges[:cap],
+                   "n_nodes": len(nodes), "n_edges": len(edges), "truncated": True,
+                   "full_result": "queries/%s.json" % q.get("query_id")})
+        out["subgraph"] = sg
+    ev = list(out.get("evidence") or [])
+    if len(ev) > 6:
+        out["n_evidence"] = len(ev)
+        out["evidence"] = ev[:6]
+    nd = list(out.get("nodes") or [])
+    if len(nd) > cap:
+        out["n_nodes"] = len(nd)
+        out["nodes"] = nd[:cap]
+    return out
 
 
 def summarize(result):
@@ -511,15 +642,31 @@ if __name__ == "__main__":
     except Exception as exc:
         tb = traceback.format_exc()
         out = "/app/output"
+        inp = None
         for i, a in enumerate(sys.argv):
             if a == "--out" and i + 1 < len(sys.argv):
                 out = sys.argv[i + 1]
+            if a == "--input" and i + 1 < len(sys.argv):
+                inp = sys.argv[i + 1]
         try:
             os.makedirs(out, exist_ok=True)
+            case, case_path = ({}, None)
+            if inp:
+                try:
+                    case, case_path = _read_case(inp)
+                except Exception:
+                    case, case_path = {}, None
+            cid = _case_id(case, inp) if inp else "unknown"
+            # Same shape as every other run: a crash still owes the reader a
+            # contract-complete result.json with the traceback attached.
+            result = _empty_result(case, cid, "UNHANDLED_EXCEPTION", str(exc)[:500],
+                                   extra={"traceback": tb[-3000:]})
             with open(os.path.join(out, "result.json"), "w", encoding="utf-8") as fh:
-                json.dump({"status": "failed", "reason": "UNHANDLED_EXCEPTION",
-                           "detail": str(exc)[:500], "traceback": tb[-3000:],
-                           "generated_at": _now(), "skill_version": VERSION},
+                json.dump(result, fh, ensure_ascii=False, indent=1)
+            with open(os.path.join(out, "validation_report.json"), "w", encoding="utf-8") as fh:
+                json.dump({"ok": False, "errors": [{"code": "UNHANDLED_EXCEPTION",
+                                                    "detail": str(exc)[:500]}],
+                           "warnings": [], "stats": {"n_errors": 1, "n_warnings": 0}},
                           fh, ensure_ascii=False, indent=1)
         except Exception:
             pass
